@@ -1,0 +1,41 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-16T16:00",
+"nowe": 0,
+"pominiete": 8,
+"wyszukiwan": 15,
+"podsumowanie": "Dodatkowy przebieg tylko na Australię i Azję (na prośbę Rafała). Znalazłem 8 kandydatów, ale żaden nie ma potwierdzonej daty z ostatnich 60 dni (część z marca–sierpnia 2026, część usunięta lub bez daty), więc żadnej nie dodałem.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Seek / agencje (Australia)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "wyniki to strony list ofert i stare PDF-y z beefcentral; brak aktualnych ofert dyrektorskich",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "MyCareersFuture / JobStreet / JobsDB (Singapur, Malezja, Hongkong)",
+"stan": "brak wyników",
+"uwaga": "tylko stanowiska poziomu manager lub executive, bez dat",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Bayt / GulfTalent / Naukrigulf (Bliski Wschód)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "Head of Category Meat w Rijadzie bez daty; reszta to ogólne zaopatrzenie",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Michael Page / Randstad / Robert Walters",
+"stan": "błąd",
+"uwaga": "strony Michael Page HK i Randstad China zwracają 410 (usunięte)",
+"ofert": 0
+}
+]
+}
+}
+]
