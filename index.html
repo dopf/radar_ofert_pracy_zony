@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Radar ofert pracy – Executive Director</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="x-dawny-opis" content="Prywatny rejestr ofert pracy na stanowiska dyrektorskie w międzynarodowym handlu mięsem, uzupełniany codziennie rano przez agenta. Można filtrować oferty, oznaczać statusy (aplikacja, kontakt z headhunterem, odrzucenie), dopisywać notatki i wskazywać agentowi portale, na których ma szukać. Wygląda jak tabela ofert z kartą szczegółów; inne nazwy: job tracker, tablica ofert pracy.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* VOICE: rzeczowy rejestr ofert, jak radar Rafała (ten sam układ i typografia).
+   IDEA: tabela ofert jak arkusz handlowy – data znalezienia po lewej, oferta w środku, ocena i status po prawej.
+   PICTURE: sama lista ofert; na górze pole „Gdzie agent ma szukać”.
+   COLOUR and TYPE: kolor wiodący bordowy (handel mięsem), reszta jak w radarze Rafała; Barlow Semi Condensed + IBM Plex.
+   LAYOUT: pole portali, zakładki, paski liczb, filtry, lista tygodniami; podstrona oferty z tabliczką danych. */
+:root {
+  --bg: #f4f2f1; --surface: #ffffff; --ink: #1d1a1b; --muted: #5f5a5b; --line: #ddd7d5;
+  --accent: #8c2f39; --accent-soft: #f6e4e5;
+  --good: #1c7547; --good-soft: #e2f2e9; --warn: #9a5a00; --warn-soft: #faeed6;
+  --bad: #b3261e; --bad-soft: #fbe5e2; --weak: #6a717c; --weak-soft: #eceef1;
+  --new: #2b8fd0; --new-soft: #dcf0fd; --remote: #1d6b6b;
+  --f-head: "Barlow Semi Condensed", "Arial Narrow", "Segoe UI", sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --r: 6px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141011; --surface: #1c1718; --ink: #ece6e6; --muted: #a59c9d; --line: #352d2e;
+    --accent: #e3929a; --accent-soft: #3a1f23; --good: #63c391; --good-soft: #15291f;
+    --warn: #e2a84f; --warn-soft: #2c2213; --bad: #f08a80; --bad-soft: #321a18;
+    --weak: #9aa1ab; --weak-soft: #23262b; --new: #6cc0f5; --new-soft: #12324a; --remote: #6cc9c9; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141011; --surface: #1c1718; --ink: #ece6e6; --muted: #a59c9d; --line: #352d2e;
+  --accent: #e3929a; --accent-soft: #3a1f23; --good: #63c391; --good-soft: #15291f;
+  --warn: #e2a84f; --warn-soft: #2c2213; --bad: #f08a80; --bad-soft: #321a18;
+  --weak: #9aa1ab; --weak-soft: #23262b; --new: #6cc0f5; --new-soft: #12324a; --remote: #6cc9c9; color-scheme: dark;
+}
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 16px; line-height: 1.5; overflow-x: clip; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3, h4 { font-family: var(--f-head); text-wrap: balance; margin: 0; letter-spacing: .005em; }
+h1 { font-size: 2.1rem; font-weight: 700; line-height: 1.08; }
+.sub { color: var(--muted); margin: 6px 0 0; font-size: .92rem; }
+.label { font-size: .78rem; color: var(--muted); font-weight: 600; }
+
+/* pole portali */
+.src-box { margin-top: 20px; padding: 16px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 0 var(--r) var(--r) 0; background: var(--surface); }
+.src-h { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.src-h h2 { font-size: 1.2rem; font-weight: 600; }
+.src-h .count { color: var(--muted); font-size: .85rem; }
+.src-h .reset { margin-left: auto; padding: 0; }
+.src-info { margin: 4px 0 12px; color: var(--muted); font-size: .9rem; max-width: 75ch; }
+.src-form { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) auto; gap: 8px; align-items: end; }
+.src-form input { font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: var(--r); padding: 8px 10px; width: 100%; min-height: 44px; }
+.src-list { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.src-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r); background: var(--bg); }
+.src-item .addr { font-weight: 600; overflow-wrap: anywhere; }
+.src-item .hint, .src-item .ag { font-size: .86rem; color: var(--muted); overflow-wrap: anywhere; }
+.src-item .ag b { color: var(--ink); font-weight: 600; }
+.src-item .del { grid-row: 1 / span 3; grid-column: 2; align-self: center; }
+.run { margin-top: 10px; font-size: .9rem; color: var(--muted); max-width: 80ch; }
+.run b { color: var(--ink); font-weight: 600; }
+
+/* paski liczb */
+.stats { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 14px; }
+.stat { display: flex; align-items: baseline; gap: 8px; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--r);
+  background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; text-align: left; min-height: 44px; }
+.stat b { font-family: var(--f-mono); font-size: 1.15rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.stat span { color: var(--muted); font-size: .86rem; }
+.stat[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.stat.plain { cursor: default; }
+.stat.remote { border: 3px solid var(--remote); padding: 6px 10px; }
+.stats-label { align-self: center; min-width: 128px; }
+.stats2 { margin-top: -6px; padding-top: 10px; border-top: 1px dashed var(--line); }
+@media (max-width: 760px) { .stats-label { min-width: 0; width: 100%; } }
+
+.filters { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: end; padding: 14px 0 18px; border-bottom: 1px solid var(--line); }
+.field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.field.grow { flex: 1 1 220px; }
+.field input[type="search"], .field select { font: inherit; font-size: 16px; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--r); padding: 7px 9px; min-width: 0; min-height: 44px; }
+.reset { font: inherit; font-size: .86rem; background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0 0 10px; text-decoration: underline; }
+
+/* lista */
+.week { margin-top: 26px; }
+.week-h { display: flex; align-items: baseline; gap: 10px; padding-bottom: 6px; border-bottom: 2px solid var(--ink); }
+.week-h h2 { font-size: 1.15rem; font-weight: 600; }
+.week-h .count { color: var(--muted); font-size: .85rem; }
+.row { display: grid; grid-template-columns: 92px minmax(0, 1fr) 190px; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.due { display: flex; flex-direction: column; gap: 2px; }
+.due .date { font-family: var(--f-mono); font-size: 1.05rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.due .left { font-size: .8rem; color: var(--muted); }
+.due.soon .left { color: var(--warn); font-weight: 600; }
+.main { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.main a.t { font-weight: 600; font-size: 1.04rem; color: var(--ink); text-decoration: none; }
+.main a.t:hover { color: var(--accent); text-decoration: underline; }
+.meta { color: var(--muted); font-size: .88rem; overflow-wrap: anywhere; }
+.money { font-family: var(--f-mono); font-size: .85rem; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.note { font-size: .88rem; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.side { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; text-align: right; }
+.src { font-size: .8rem; color: var(--muted); }
+.pill { display: inline-block; font-size: .78rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; border: 1px solid transparent; }
+.r-top { background: var(--good); color: var(--surface); }
+.r-good { background: var(--good-soft); color: var(--good); border-color: var(--good); }
+.r-warn { background: var(--warn-soft); color: var(--warn); }
+.r-weak { background: var(--weak-soft); color: var(--weak); }
+.r-bad { background: var(--bad-soft); color: var(--bad); }
+.m-zdalnie { background: none; color: var(--remote); border-color: var(--remote); }
+.m-relokacja { background: none; color: var(--accent); border-color: var(--accent); }
+.s-aplikowalam, .s-headhunter, .s-wlasciciel { background: var(--good-soft); color: var(--good); }
+.s-rozmowa { background: var(--good); color: var(--surface); }
+.s-odmowa { background: var(--bad-soft); color: var(--bad); }
+.s-odrzucona { background: var(--weak-soft); color: var(--weak); }
+.s-zdjeta { background: var(--weak-soft); color: var(--bad); text-decoration: line-through; }
+.row.dim .main a.t, .row.dim .due .date { color: var(--muted); }
+.row.new { background: var(--new-soft); box-shadow: inset 4px 0 0 var(--new); margin: 0 -12px; padding: 14px 12px; }
+/* praca zdalna (jej pierwszy wybór): gruba ramka, jak Szczecin w radarze Rafała */
+.row.remote { border: 3px solid var(--remote); border-radius: 8px; margin: 10px -12px; padding: 12px; }
+.p-new { background: var(--new); color: var(--surface); }
+.mynote { margin-top: 4px; padding: 6px 10px; border-left: 3px solid var(--line); background: var(--surface); border-radius: 0 var(--r) var(--r) 0; font-size: .86rem; color: var(--muted); overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tabs { display: flex; gap: 6px; margin-top: 22px; border-bottom: 2px solid var(--line); }
+.tabs button { font: inherit; font-weight: 600; padding: 9px 14px; border: 0; border-bottom: 3px solid transparent; margin-bottom: -2px; background: none; color: var(--muted); cursor: pointer; min-height: 44px; }
+.tabs button[aria-pressed="true"] { color: var(--accent); border-bottom-color: var(--accent); }
+.empty, .state { padding: 28px 0; color: var(--muted); }
+
+/* podstrona oferty */
+.nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: center; margin-bottom: 18px; font-size: .94rem; }
+.nav .pn { display: flex; gap: 14px; }
+.nav a { text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+.d-head { display: flex; flex-direction: column; gap: 6px; }
+.d-head h2 { font-size: 1.9rem; font-weight: 700; line-height: 1.12; }
+.d-head .emp { font-size: 1.05rem; color: var(--muted); }
+.d-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; margin-top: 22px; align-items: start; }
+.tblock { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); border: 1.5px solid var(--ink); border-radius: 2px; background: var(--surface); }
+.tblock div { padding: 8px 10px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.tblock .v { font-size: .92rem; overflow-wrap: anywhere; }
+.tblock .v.mono { font-family: var(--f-mono); font-size: .9rem; }
+.content { margin-top: 26px; display: flex; flex-direction: column; gap: 22px; }
+.content h3 { font-size: 1.2rem; font-weight: 600; padding-bottom: 4px; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.content h4 { font-family: var(--f-body); font-size: .96rem; font-weight: 600; margin: 10px 0 4px; }
+.content p { margin: 0 0 8px; max-width: 68ch; }
+.content ul { margin: 0; padding-left: 20px; max-width: 68ch; }
+.content li { margin-bottom: 5px; }
+.fetched { font-size: .84rem; color: var(--muted); margin-top: 8px; }
+aside.panel { display: flex; flex-direction: column; gap: 14px; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); }
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.box p { margin: 0; font-size: .92rem; }
+.apply { display: block; text-align: center; background: var(--accent); color: var(--surface); text-decoration: none; font-weight: 600; padding: 11px 14px; border-radius: var(--r); }
+.apply:hover { filter: brightness(1.08); }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button { font: inherit; font-size: .86rem; padding: 6px 10px; min-height: 40px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.seg button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.seg button:disabled, textarea:disabled, input:disabled { opacity: .55; cursor: not-allowed; }
+textarea { font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: var(--r); padding: 8px; min-height: 96px; resize: vertical; width: 100%; }
+.btn { font: inherit; font-size: .9rem; align-self: flex-start; padding: 8px 14px; min-height: 44px; border-radius: var(--r); border: 1px solid var(--accent); background: none; color: var(--accent); cursor: pointer; white-space: nowrap; }
+.btn.dirty, .btn.main-btn { background: var(--accent); color: var(--surface); font-weight: 600; }
+.btn.done { border-color: var(--good); background: var(--good-soft); color: var(--good); font-weight: 600; cursor: default; }
+.btn.err, .btn.warn { border-color: var(--bad); color: var(--bad); font-weight: 600; }
+.btn:disabled:not(.done) { opacity: .55; cursor: not-allowed; }
+.saved, .note-msg { font-size: .84rem; color: var(--muted); min-height: 1.2em; }
+.note-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.note-msg.dirty { color: var(--warn); font-weight: 600; }
+.note-msg.ok { color: var(--good); }
+.note-msg.err { color: var(--bad); font-weight: 600; }
+
+@media (max-width: 760px) {
+  .row { grid-template-columns: 1fr; gap: 6px; }
+  .due { flex-direction: row; align-items: baseline; gap: 10px; }
+  .side { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: flex-start; text-align: left; }
+  .d-grid { grid-template-columns: 1fr; }
+  aside.panel { position: static; order: -1; }
+  .src-form { grid-template-columns: 1fr; }
+  .src-form .btn { align-self: stretch; }
+  h1 { font-size: 1.8rem; }
+  .d-head h2 { font-size: 1.5rem; }
+}
+@media (prefers-reduced-motion: no-preference) { .stat, .seg button { transition: background-color .15s, border-color .15s; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Radar ofert pracy – Executive Director</h1>
+    <p class="sub" id="sub">Międzynarodowy handel mięsem · praca zdalna albo relokacja (także Australia i Azja). Agent szuka codziennie o 9:00 i tylko ofert z ostatnich 60 dni; strona odświeża się sama.</p>
+    <p class="run" id="run" hidden></p>
+  </header>
+
+  <main id="v-list">
+    <section class="src-box" id="src-box" aria-labelledby="src-h">
+      <div class="src-h">
+        <h2 id="src-h">Gdzie agent ma szukać</h2>
+        <span class="count" id="src-count"></span>
+        <button type="button" class="reset" id="src-toggle" aria-expanded="true">Zwiń</button>
+      </div>
+      <div id="src-body">
+        <p class="src-info">Chcesz, żeby agent szukał na innym portalu albo pomijał jakiś kraj, stanowisko lub firmę? Powiedz Rafałowi – dopisze to do założeń agenta.</p>
+        <form class="src-form" id="src-form" style="display:none">
+          <div class="field"><label class="label" for="src-addr">Portal lub strona z ofertami</label>
+            <input id="src-addr" maxlength="300" placeholder="np. https://www.seek.com.au" autocomplete="off" required></div>
+          <div class="field"><label class="label" for="src-hint">Wskazówka dla agenta (opcjonalnie)</label>
+            <input id="src-hint" maxlength="300" placeholder="np. szukaj „meat trader”, tylko Wielka Brytania" autocomplete="off"></div>
+          <button type="submit" class="btn main-btn" id="src-add">Dodaj</button>
+        </form>
+        <p class="note-msg" id="src-msg" role="status"></p>
+        <ul class="src-list" id="src-list"></ul>
+      </div>
+    </section>
+
+    <div class="tabs" id="tabs"><button type="button" data-b="akt">Aktualne</button><button type="button" data-b="exp">Archiwum</button></div>
+    <div class="stats" id="stats"></div>
+    <div class="stats stats2" id="stats2"></div>
+    <div class="filters" role="search">
+      <div class="field grow">
+        <label class="label" for="f-q">Szukaj</label>
+        <input type="search" id="f-q" placeholder="stanowisko, firma, kraj…" autocomplete="off">
+      </div>
+      <div class="field">
+        <label class="label" for="f-ocena">Ocena agenta</label>
+        <select id="f-ocena">
+          <option value="all">Wszystkie</option>
+          <option value="top">Bardzo dobre</option>
+          <option value="good">Dobre i lepsze</option>
+          <option value="warn">Ambitne</option>
+          <option value="weak">Słabe i bez wymagań</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="label" for="f-tryb">Tryb pracy</label>
+        <select id="f-tryb">
+          <option value="all">Każdy</option>
+          <option value="zdalnie">Zdalnie</option>
+          <option value="relokacja">Relokacja</option>
+          <option value="inne">Hybryda, biuro, nieznany</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="label" for="f-status">Mój status</label>
+        <select id="f-status">
+          <option value="bez">Bez ofert, przy których coś zrobiłam</option>
+          <option value="all">Wszystkie</option>
+          <option value="moje">Moje aplikacje i kontakty</option>
+          <option value="aplikowalam">Aplikowałam</option>
+          <option value="headhunter">Kontakt z headhunterem</option>
+          <option value="wlasciciel">Kontakt z właścicielem firmy</option>
+          <option value="rozmowa">Rozmowa</option>
+          <option value="odmowa">Odmowa firmy</option>
+          <option value="odrzucona">Odrzucone przeze mnie</option>
+          <option value="zdjeta">Nieaktualne</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="label" for="f-portal">Portal</label>
+        <select id="f-portal"><option value="all">Wszystkie</option></select>
+      </div>
+      <button class="reset" id="f-reset" type="button">Wyczyść filtry</button>
+    </div>
+    <div id="list"><p class="state">Wczytuję oferty…</p></div>
+  </main>
+
+  <main id="v-detail" hidden></main>
+</div>
+
+<script>
+{
+  "use strict";
+  const RATING = {
+    "bardzo-dobre": ["Bardzo dobre", "r-top", 0], "dobre": ["Dobre", "r-good", 1], "ambitne": ["Ambitne", "r-warn", 2],
+    "slabe": ["Słabe", "r-weak", 4], "brak-wymagan": ["Brak wymagań", "r-bad", 5]
+  };
+  const STATUS = {
+    "aplikowalam": "Aplikowałam", "headhunter": "Kontakt z headhunterem", "wlasciciel": "Kontakt z właścicielem firmy",
+    "rozmowa": "Rozmowa", "odmowa": "Odmowa firmy", "odrzucona": "Odrzucona przeze mnie", "zdjeta": "Nieaktualna"
+  };
+  const MINE = ["aplikowalam", "headhunter", "wlasciciel", "rozmowa", "odmowa"];
+  const MODE = { "zdalnie": "Zdalnie", "relokacja": "Relokacja", "hybryda": "Hybryda", "biuro": "Na miejscu", "nieznany": "" };
+  const DEFAULTS = { q: "", ocena: "all", tryb: "all", status: "bez", portal: "all", nowe: false, box: "akt", statusAkt: "" };
+  const KEEP_DAYS = 60;  // oferta bez terminu przechodzi do archiwum po 60 dniach od znalezienia
+  let offers = [], statuses = {}, portals = [], runs = [], db = null, dbState = "loading", dataState = "loading", F = load();
+  let byKey = {}, detailId = null, srcOpen = true;
+  const $ = (id) => document.getElementById(id);
+
+  function el(tag, attrs, ...kids) {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k === "class") n.className = v; else if (k === "text") n.textContent = v; else n.setAttribute(k, v === true ? "" : v);
+    }
+    for (const c of kids.flat()) if (c != null && c !== false) n.append(c.nodeType ? c : document.createTextNode(String(c)));
+    return n;
+  }
+  function load() {
+    let f;
+    try { f = Object.assign({}, DEFAULTS, JSON.parse(localStorage.getItem("radar-zony-filtry") || "{}")); } catch (e) { f = Object.assign({}, DEFAULTS); }
+    if (f.box === "exp") { f.box = "akt"; f.status = f.statusAkt || DEFAULTS.status; }
+    f.nowe = false;
+    return f;
+  }
+  function store() { try { localStorage.setItem("radar-zony-filtry", JSON.stringify(F)); } catch (e) { /* brak pamięci przeglądarki */ } }
+
+  // ---------- daty (dzień lokalny, nie toISOString)
+  const DAY = 86400000;
+  function today() { const n = new Date(); return Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()); }
+  let TODAY = today();
+  function utc(iso) { const [y, m, d] = String(iso).slice(0, 10).split("-").map(Number); return Date.UTC(y, m - 1, d); }
+  function ddmm(t) { const d = new Date(t); return String(d.getUTCDate()).padStart(2, "0") + "." + String(d.getUTCMonth() + 1).padStart(2, "0"); }
+  function full(iso) { return /^\d{4}-\d{2}-\d{2}/.test(iso || "") ? ddmm(utc(iso)) + "." + iso.slice(0, 4) : ""; }
+  function hhmm(iso) { const d = new Date(iso); return isNaN(d) ? "" : String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); }
+  function age(o) { return Math.round((TODAY - utc(o.added)) / DAY); }
+  function daysLeft(o) { return o.expires ? Math.round((utc(o.expires) - TODAY) / DAY) : null; }
+  function st(o) { const s = (statuses[o.id] && statuses[o.id].status) || ""; return STATUS[s] ? s : ""; }
+  function isActive(o) {
+    if (st(o) === "zdjeta") return false;
+    const n = daysLeft(o);
+    if (n != null) return n >= 0;
+    return age(o) <= KEEP_DAYS;
+  }
+  let lastBatch = "";
+  function addedAt(o) { const t = new Date(o.addedAt || (o.added + "T09:00")).getTime(); return isNaN(t) ? 0 : t; }
+  function isNew(o) { return isActive(o) && o.added >= lastBatch && Date.now() - addedAt(o) < DAY; }
+  function key(o) { return "o-" + String(o.id).replace(/[^A-Za-z0-9-]/g, "-"); }
+  function modeGroup(o) { return o.mode === "zdalnie" || o.mode === "relokacja" ? o.mode : "inne"; }
+  function safeUrl(u) { return typeof u === "string" && u.startsWith("https://") ? u : null; }
+  function plural(n, a, b, c) { return n === 1 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? b : c; }
+
+  // ---------- filtrowanie
+  function pass(o, ignoreStatus) {
+    const r = (RATING[o.rating] || ["", "", 9])[2], s = st(o);
+    const showMine = (F.status === "moje" || MINE.includes(F.status)) && MINE.includes(s);
+    if (F.box === "exp") { if (isActive(o)) return false; } else if (!isActive(o) && !showMine) return false;
+    if (F.nowe && !isNew(o)) return false;
+    if (F.ocena === "top" && r !== 0) return false;
+    if (F.ocena === "good" && r > 1) return false;
+    if (F.ocena === "warn" && r !== 2) return false;
+    if (F.ocena === "weak" && r < 4) return false;
+    if (F.tryb !== "all" && modeGroup(o) !== F.tryb) return false;
+    if (F.portal !== "all" && (o.portal || "") !== F.portal) return false;
+    if (!ignoreStatus) {
+      if (F.box !== "exp" && F.status === "bez" && s) return false;
+      if (F.status === "moje" && !MINE.includes(s)) return false;
+      if (!["all", "bez", "moje"].includes(F.status) && s !== F.status) return false;
+    }
+    if (F.q) {
+      const hay = [o.title, o.employer, o.place, o.country, o.note, o.salary, o.portal].join(" ").toLowerCase();
+      if (!F.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
+    }
+    return true;
+  }
+  function visible() {
+    return offers.filter((o) => pass(o)).sort((a, b) => String(b.added).localeCompare(String(a.added)) ||
+      ((RATING[a.rating] || [0, 0, 9])[2] - (RATING[b.rating] || [0, 0, 9])[2]) || String(a.title).localeCompare(String(b.title), "pl"));
+  }
+
+  // ---------- pole portali
+  function lastRun() { return runs.reduce((m, r) => (!m || String(r.data) > String(m.data) ? r : m), null); }
+  function renderRun() {
+    const r = lastRun(), box = $("run");
+    if (!r) { box.hidden = true; return; }
+    box.hidden = false;
+    box.replaceChildren(el("b", { text: "Ostatnie wyszukiwanie: " + full(r.data) + (hhmm(r.data) ? ", " + hhmm(r.data) : "") + ". " }),
+      (Number(r.nowe) || 0) + " " + plural(Number(r.nowe) || 0, "nowa oferta", "nowe oferty", "nowych ofert") + ". ",
+      r.podsumowanie ? String(r.podsumowanie) : "");
+  }
+  function renderSources() {
+    const list = $("src-list"), r = lastRun(), off = !db || dbState === "error";
+    $("src-count").textContent = portals.length ? portals.length + " " + plural(portals.length, "wpis", "wpisy", "wpisów") : "brak wpisów – agent szuka na portalach startowych";
+    $("src-toggle").textContent = srcOpen ? "Zwiń" : "Pokaż";
+    $("src-toggle").setAttribute("aria-expanded", String(srcOpen));
+    $("src-body").hidden = !srcOpen;
+    for (const id of ["src-addr", "src-hint", "src-add"]) $(id).disabled = off;
+    const msg = $("src-msg");
+    if (!msg.dataset.keep) {
+      msg.className = "note-msg";
+      msg.textContent = !off ? "" : dbState === "loading" ? "Wczytuję…" : dbState === "error" ? "Brak połączenia z zapisem. Odśwież stronę." : "Ta przeglądarka nie pozwala niczego zapisywać.";
+    }
+    list.replaceChildren();
+    for (const p of portals.slice().sort((a, b) => String(b.dodano).localeCompare(String(a.dodano)))) {
+      const u = safeUrl(p.adres);
+      const info = r && Array.isArray(r.zrodla) ? r.zrodla.find((z) => z && z.id === p.id) : null;
+      const pending = !r || String(p.dodano) > String(r.data);
+      const ag = info ? el("span", { class: "ag" }, el("b", { text: "Agent: " }), [info.stan, info.ofert != null ? info.ofert + " " + plural(Number(info.ofert), "oferta", "oferty", "ofert") : "", info.uwaga].filter(Boolean).join(" · "))
+        : el("span", { class: "ag", text: pending ? "Agent uwzględni ten wpis przy najbliższym wyszukiwaniu (9:00)." : "Agent nie zgłosił jeszcze wyniku dla tego wpisu." });
+      const del = el("button", { type: "button", class: "btn del", "aria-label": "Usuń: " + (p.adres || "") }, "Usuń");
+      del.disabled = off;
+      del.addEventListener("click", () => {
+        if (!del.classList.contains("warn")) { del.classList.add("warn"); del.textContent = "Na pewno usunąć?"; setTimeout(() => { del.classList.remove("warn"); del.textContent = "Usuń"; }, 5000); return; }
+        del.disabled = true; del.textContent = "Usuwam…";
+        db.collection("portale").doc(p.id).delete().catch((e) => { del.disabled = false; del.textContent = "Nie usunięto – spróbuj ponownie"; });
+      });
+      list.append(el("li", { class: "src-item" },
+        u ? el("a", { class: "addr", href: u, target: "_blank", rel: "noopener", text: p.adres }) : el("span", { class: "addr", text: p.adres || "" }),
+        del,
+        el("span", { class: "hint", text: (p.wskazowka ? "Wskazówka: " + p.wskazowka + " · " : "") + "dodano " + full(String(p.dodano || "").slice(0, 10)) }),
+        ag));
+    }
+  }
+  $("src-toggle").addEventListener("click", () => { srcOpen = !srcOpen; renderSources(); });
+  $("src-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (!db) return;
+    const adres = $("src-addr").value.trim(), wskazowka = $("src-hint").value.trim(), msg = $("src-msg");
+    if (!adres) return;
+    if (portals.some((p) => String(p.adres).toLowerCase() === adres.toLowerCase())) { msg.className = "note-msg err"; msg.textContent = "Ten wpis już jest na liście."; return; }
+    const id = "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    $("src-add").disabled = true; msg.className = "note-msg"; msg.textContent = "Zapisuję…"; msg.dataset.keep = "1";
+    db.collection("portale").doc(id).set({ adres, wskazowka, dodano: new Date().toISOString() })
+      .then(() => { $("src-addr").value = ""; $("src-hint").value = ""; msg.className = "note-msg ok"; msg.textContent = "Dodano. Agent przeczyta to przy najbliższym wyszukiwaniu."; })
+      .catch((err) => { msg.className = "note-msg err"; msg.textContent = "Nie zapisano (" + (err && err.code || "błąd") + "). Spróbuj ponownie."; })
+      .finally(() => { $("src-add").disabled = false; setTimeout(() => { delete msg.dataset.keep; renderSources(); }, 8000); });
+  });
+
+  // ---------- widok listy
+  function pill(cls, text) { return el("span", { class: "pill " + cls, text }); }
+  function ratingPill(o) { const r = RATING[o.rating] || [o.rating || "bez oceny", "r-weak"]; return pill(r[1], r[0]); }
+
+  function renderStats() {
+    const act = offers.filter(isActive), exp = offers.filter((o) => !isActive(o));
+    $("tabs").querySelectorAll("button").forEach((b) => {
+      b.setAttribute("aria-pressed", String(b.dataset.b === F.box));
+      b.textContent = b.dataset.b === "akt" ? "Aktualne (" + act.length + ")" : "Archiwum (" + exp.length + ")";
+    });
+    let box = $("stats"); box.replaceChildren();
+    $("stats2").replaceChildren(); $("stats2").hidden = F.box === "exp";
+    const mk = (n, label, pressed, onClick, cls) => {
+      const b = el("button", { class: "stat" + (onClick ? "" : " plain") + (cls ? " " + cls : ""), type: "button", "aria-pressed": onClick ? String(!!pressed) : null }, el("b", { text: n }), el("span", { text: label }));
+      if (onClick) b.addEventListener("click", onClick); else b.disabled = true;
+      box.append(b);
+    };
+    if (F.box === "exp") {
+      mk(exp.length, "w archiwum", false, null);
+      mk(exp.filter((o) => MINE.includes(st(o))).length, "moje aplikacje i kontakty", F.status === "moje", () => { F.status = F.status === "moje" ? "all" : "moje"; changed(); });
+      return;
+    }
+    const row = (list, statusF, title) => {
+      const on = F.status === statusF;
+      const tog = (fn) => () => { const was = on; F.status = statusF; fn(was); changed(); };
+      box.append(el("span", { class: "label stats-label", text: title }));
+      mk(list.length, statusF === "all" ? "aktywnych ofert" : "do przejrzenia", null, null);
+      mk(list.filter((o) => o.mode === "zdalnie").length, "zdalnie", on && F.tryb === "zdalnie", tog((was) => { F.tryb = was && F.tryb === "zdalnie" ? "all" : "zdalnie"; }), "remote");
+      mk(list.filter((o) => o.mode === "relokacja").length, "z relokacją", on && F.tryb === "relokacja", tog((was) => { F.tryb = was && F.tryb === "relokacja" ? "all" : "relokacja"; }));
+      const nw = list.filter(isNew).length;
+      if (nw) mk(nw, "nowe, ostatnie 24 h", on && F.nowe, tog((was) => { F.nowe = !(was && F.nowe); }));
+      mk(list.filter((o) => o.rating === "bardzo-dobre").length, "bardzo dobre", on && F.ocena === "top", tog((was) => { F.ocena = was && F.ocena === "top" ? "all" : "top"; }));
+    };
+    if (!act.some(isNew)) F.nowe = false;
+    row(act, "all", "Wszystkie aktywne");
+    mk(offers.filter((o) => MINE.includes(st(o))).length, "moje aplikacje i kontakty", F.status === "moje", () => { F.status = F.status === "moje" ? "bez" : "moje"; changed(); });
+    box = $("stats2");
+    row(act.filter((o) => !st(o)), "bez", "Do przejrzenia");
+  }
+
+  function weekLabel(t) {
+    const dow = (new Date(t).getUTCDay() + 6) % 7, mon = t - dow * DAY, sun = mon + 6 * DAY;
+    const mon0 = TODAY - ((new Date(TODAY).getUTCDay() + 6) % 7) * DAY;
+    if (mon === mon0) return [mon, "Znalezione w tym tygodniu"];
+    if (mon === mon0 - 7 * DAY) return [mon, "Poprzedni tydzień · " + ddmm(mon) + "–" + ddmm(sun)];
+    return [mon, "Tydzień " + ddmm(mon) + "–" + ddmm(sun)];
+  }
+
+  function syncPortalOptions() {
+    const sel = $("f-portal"), names = [...new Set(offers.map((o) => o.portal).filter(Boolean))].sort((a, b) => a.localeCompare(b, "pl"));
+    if (F.portal !== "all" && !names.includes(F.portal)) names.push(F.portal);
+    sel.replaceChildren(el("option", { value: "all", text: "Wszystkie" }), ...names.map((n) => el("option", { value: n, text: n })));
+    sel.value = F.portal;
+  }
+
+  function renderList() {
+    renderStats();
+    const list = $("list"); list.replaceChildren();
+    if (dataState !== "ok") {
+      list.append(el("p", { class: "state", text: dataState === "loading" ? "Wczytuję oferty…" : "Nie udało się wczytać ofert. Odśwież stronę za chwilę." }));
+      return;
+    }
+    if (!offers.length) { list.append(el("p", { class: "empty", text: "Agent nie dodał jeszcze ofert. Pierwsze znajdzie przy najbliższym wyszukiwaniu o 9:00." })); return; }
+    const rows = visible();
+    if (!rows.length) { list.append(el("p", { class: "empty", text: F.box === "exp" ? "Archiwum jest puste albo nic nie pasuje do filtrów." : "Żadna oferta nie pasuje do filtrów. Zmień filtry albo kliknij „Wyczyść filtry”." })); return; }
+    const groups = new Map();
+    for (const o of rows) {
+      const [k, label] = weekLabel(utc(o.added));
+      if (!groups.has(k)) groups.set(k, { label, items: [] });
+      groups.get(k).items.push(o);
+    }
+    for (const k of [...groups.keys()].sort((a, b) => b - a)) {
+      const g = groups.get(k), n = g.items.length;
+      const sec = el("section", { class: "week" }, el("div", { class: "week-h" }, el("h2", { text: g.label }), el("span", { class: "count", text: n + " " + plural(n, "oferta", "oferty", "ofert") })));
+      for (const o of g.items) sec.append(row(o));
+      list.append(sec);
+    }
+  }
+
+  function row(o) {
+    const act = isActive(o), n = daysLeft(o);
+    const due = el("div", { class: "due" + (act && n != null && n <= 7 ? " soon" : "") },
+      el("span", { class: "date", text: ddmm(utc(o.added)) }),
+      el("span", { class: "left", text: n == null ? "znaleziona" : n < 0 ? "po terminie" : n === 0 ? "ostatni dzień" : "do " + ddmm(utc(o.expires)) }));
+    const note = ((statuses[o.id] || {}).notatka || "").trim();
+    const main = el("div", { class: "main" },
+      el("a", { class: "t", href: "#" + key(o), text: o.title || "Oferta" }),
+      el("div", { class: "meta", text: [o.employer, o.place].filter(Boolean).join(" · ") }),
+      o.salary ? el("div", { class: "money", text: o.salary }) : null,
+      o.note ? el("div", { class: "note", text: o.note }) : null,
+      note ? el("div", { class: "mynote", text: "Moja notatka: " + note }) : null);
+    const s = st(o), nowa = isNew(o);
+    const side = el("div", { class: "side" }, nowa ? pill("p-new", "Nowa") : null, ratingPill(o),
+      MODE[o.mode] ? pill("m-" + o.mode, MODE[o.mode]) : null, s ? pill("s-" + s, STATUS[s]) : null,
+      el("span", { class: "src", text: o.portal || "" }));
+    return el("article", { class: "row" + (act ? "" : " dim") + (nowa ? " new" : "") + (o.mode === "zdalnie" && act ? " remote" : "") }, due, main, side);
+  }
+
+  // ---------- podstrona oferty
+  function renderDetail(o) {
+    detailId = o.id;
+    const v = $("v-detail"); v.replaceChildren();
+    const rows = visible(), i = rows.findIndex((x) => x.id === o.id);
+    const prev = i > 0 ? rows[i - 1] : null, next = i >= 0 && i < rows.length - 1 ? rows[i + 1] : null;
+    v.append(el("nav", { class: "nav" },
+      el("a", { href: "#lista", text: "← Wszystkie oferty" }),
+      el("span", { class: "pn" }, prev ? el("a", { href: "#" + key(prev), text: "‹ poprzednia" }) : null, next ? el("a", { href: "#" + key(next), text: "następna ›" }) : null)));
+    v.append(el("div", { class: "d-head" },
+      el("span", { class: "label", text: "Agent " + full(o.added) + (o.portal ? " · " + o.portal : "") + (o.query ? " · wyszukiwanie: " + o.query : "") }),
+      el("h2", { text: o.title || "Oferta" }),
+      el("div", { class: "emp", text: o.employer || "" })));
+    const cells = [
+      ["Miejsce", o.place], ["Kraj", o.country], ["Tryb pracy", MODE[o.mode] || "nieznany"],
+      ["Wynagrodzenie", o.salary || "nie podano"], ["Opublikowano", full(o.posted), true],
+      ["Ważna do", o.expires ? full(o.expires) : "", true], ["Znaleziona", full(o.added), true], ["Portal", o.portal]
+    ].filter((c) => c[1]);
+    const tb = el("div", { class: "tblock" });
+    for (const [l, val, mono] of cells) tb.append(el("div", {}, el("span", { class: "label", text: l }), el("span", { class: "v" + (mono ? " mono" : ""), text: val })));
+    const content = el("div", { class: "content", id: "d-content" });
+    const left = el("div", {}, tb, content);
+    const panel = el("aside", { class: "panel" });
+    const src = safeUrl(o.url);
+    if (src) panel.append(el("a", { class: "apply", href: src, target: "_blank", rel: "noopener", text: "Otwórz ogłoszenie" + (o.portal ? " na " + o.portal : "") + " ↗" }));
+    panel.append(el("div", { class: "box" }, el("span", { class: "label", text: "Ocena agenta" }), el("div", {}, ratingPill(o)), o.note ? el("p", { text: o.note }) : null));
+    panel.append(statusBox(o));
+    v.append(el("div", { class: "d-grid" }, left, panel));
+    showText(o, content);
+  }
+  function showText(t, c) {
+    {
+      const sections = Array.isArray(t.sections) ? t.sections : [];
+      if (!sections.length) c.append(el("p", { text: "Portal nie pozwolił pobrać treści tego ogłoszenia. Ocena agenta opiera się na opisie z wyszukiwarki – otwórz ogłoszenie na stronie źródłowej." }));
+      for (const s of sections) {
+        const sec = el("section", {}, el("h3", { text: s.t || "Opis" }));
+        let ul = null;
+        for (const line of Array.isArray(s.lines) ? s.lines : []) {
+          const l = String(line);
+          if (l.startsWith("• ")) { if (!ul) { ul = el("ul"); sec.append(ul); } ul.append(el("li", { text: l.slice(2) })); continue; }
+          ul = null;
+          sec.append(l.endsWith(":") && l.length < 80 ? el("h4", { text: l }) : el("p", { text: l }));
+        }
+        c.append(sec);
+      }
+      if (t.fetched) c.append(el("p", { class: "fetched", text: "Treść pobrana " + full(t.fetched) + ". Aktualna wersja i formularz aplikacji są na stronie ogłoszenia." }));
+    }
+  }
+
+  function statusBox(o) {
+    const box = el("div", { class: "box" }, el("span", { class: "label", text: "Mój status" }),
+      el("p", { class: "src-info", text: "Statusy i notatki zapisują się tylko w tej przeglądarce, na tym urządzeniu. Agent ich nie widzi." }));
+    const seg = el("div", { class: "seg", id: "status-seg" });
+    for (const [k, label] of Object.entries(STATUS)) {
+      const b = el("button", { type: "button", "data-s": k, text: label });
+      b.addEventListener("click", () => setStatus(o, st(o) === k ? "" : k));
+      seg.append(b);
+    }
+    const ta = el("textarea", { id: "status-note", placeholder: "Notatka dla siebie: dlaczego odrzucasz, z kim rozmawiałaś, co wysłałaś…" });
+    const save = el("button", { class: "btn", type: "button", id: "status-save", text: "Zapisz notatkę" });
+    save.addEventListener("click", () => setNote(o, ta.value));
+    ta.addEventListener("input", () => noteState(o));
+    box.append(seg, ta, el("div", { class: "note-row" }, save, el("span", { class: "note-msg", id: "note-msg", role: "status" })), el("div", { class: "saved", id: "status-msg" }));
+    setTimeout(() => updateStatusUI(o, true), 0);
+    return box;
+  }
+  let noteBusy = false;
+  function noteState(o, flash) {
+    const ta = $("status-note"), save = $("status-save"), nm = $("note-msg");
+    if (!ta || !save || !nm || noteBusy) return;
+    const off = !db || dbState === "error", saved = (statuses[o.id] || {}).notatka || "", dirty = ta.value.trim() !== saved;
+    save.classList.remove("dirty", "done", "err"); nm.className = "note-msg";
+    if (off) { save.disabled = true; save.textContent = "Zapisz notatkę"; nm.textContent = ""; return; }
+    if (dirty) { save.disabled = false; save.classList.add("dirty"); save.textContent = "Zapisz notatkę"; nm.classList.add("dirty"); nm.textContent = "Niezapisane zmiany"; }
+    else if (saved) { save.disabled = true; save.classList.add("done"); save.textContent = "✓ Notatka zapisana"; nm.classList.add("ok"); nm.textContent = flash || ""; }
+    else { save.disabled = true; save.textContent = "Zapisz notatkę"; nm.textContent = ""; }
+  }
+  function updateStatusUI(o, fillNote) {
+    const seg = $("status-seg"); if (!seg) return;
+    const cur = statuses[o.id] || {}, off = !db || dbState === "error";
+    seg.querySelectorAll("button").forEach((b) => { b.setAttribute("aria-pressed", String(b.dataset.s === (cur.status || ""))); b.disabled = off; });
+    const ta = $("status-note"), msg = $("status-msg");
+    ta.disabled = off;
+    if (fillNote && document.activeElement !== ta) ta.value = cur.notatka || "";
+    if (off) msg.textContent = dbState === "error" ? "Nie udało się połączyć z zapisem. Odśwież stronę." : dbState === "loading" ? "Wczytuję statusy…" : "Ta przeglądarka nie pozwala zapisywać statusów (np. tryb prywatny).";
+    else if (!msg.dataset.fresh) msg.textContent = cur.zmieniono ? "Ostatnia zmiana: " + full(cur.zmieniono.slice(0, 10)) + (cur.wyslano ? " · aplikowałam " + full(cur.wyslano) : "") : "";
+    noteState(o);
+  }
+  const queues = {};
+  function localDay() { const n = new Date(); return n.getFullYear() + "-" + String(n.getMonth() + 1).padStart(2, "0") + "-" + String(n.getDate()).padStart(2, "0"); }
+  function write(o, patch) {
+    if (!db) return null;
+    const cur = statuses[o.id] || {};
+    const next = Object.assign({ status: cur.status || "", notatka: cur.notatka || "" }, cur.wyslano ? { wyslano: cur.wyslano } : {}, patch, { zmieniono: new Date().toISOString() });
+    if (next.status === "aplikowalam" && !next.wyslano) next.wyslano = localDay();
+    const ref = db.collection("statusy").doc(o.id), msg = $("status-msg");
+    queues[o.id] = (queues[o.id] || Promise.resolve()).catch(() => {}).then(() => (!next.status && !next.notatka ? ref.delete() : ref.set(next)))
+      .then(() => { if (msg) { msg.dataset.fresh = "1"; msg.textContent = "Zapisano."; } });
+    return queues[o.id];
+  }
+  function setStatus(o, s) {
+    const p = write(o, { status: s });
+    if (p) p.catch((e) => { const msg = $("status-msg"); if (msg) msg.textContent = "Nie zapisano (" + (e && e.code || "błąd") + "). Spróbuj ponownie."; });
+  }
+  function setNote(o, text) {
+    const save = $("status-save"), nm = $("note-msg");
+    noteBusy = true;
+    if (save) { save.disabled = true; save.classList.remove("dirty", "err"); save.textContent = "Zapisywanie…"; }
+    const p = write(o, { notatka: text.trim() });
+    if (!p) { noteBusy = false; noteState(o); return; }
+    p.then(() => {
+      noteBusy = false; statuses[o.id] = Object.assign({}, statuses[o.id] || {}, { notatka: text.trim() });
+      const t = new Date(); noteState(o, "Zapisano o " + String(t.getHours()).padStart(2, "0") + ":" + String(t.getMinutes()).padStart(2, "0"));
+    }).catch((e) => {
+      noteBusy = false;
+      if (save) { save.disabled = false; save.classList.add("err"); save.textContent = "Zapisz ponownie"; }
+      if (nm) { nm.className = "note-msg err"; nm.textContent = "Nie zapisano (" + (e && e.code || "błąd") + ")"; }
+    });
+  }
+
+  // ---------- trasy
+  let listScroll = 0;
+  function route() {
+    const h = location.hash.slice(1), o = h.startsWith("o-") ? byKey[h] : null;
+    if (o) {
+      if ($("v-detail").hidden) listScroll = window.scrollY;
+      $("v-list").hidden = true; $("v-detail").hidden = false;
+      if (detailId !== o.id) { renderDetail(o); window.scrollTo(0, 0); }
+      document.title = o.title + " · Radar ofert pracy";
+    } else {
+      const wasDetail = detailId != null;
+      detailId = null;
+      $("v-detail").hidden = true; $("v-list").hidden = false;
+      renderList(); if (wasDetail) window.scrollTo(0, listScroll);
+      document.title = "Radar ofert pracy – Executive Director";
+    }
+  }
+  function changed() { store(); syncInputs(); renderList(); }
+  function syncInputs() {
+    $("f-q").value = F.q; $("f-ocena").value = F.ocena; $("f-tryb").value = F.tryb; $("f-status").value = F.status;
+    syncPortalOptions();
+    const d = $("f-status").querySelector('option[value="bez"]'); d.hidden = d.disabled = F.box === "exp";
+  }
+  let qTimer = null;
+  $("f-q").addEventListener("input", (e) => { clearTimeout(qTimer); qTimer = setTimeout(() => { F.q = e.target.value.trim(); store(); renderList(); }, 150); });
+  for (const [id, k] of [["f-ocena", "ocena"], ["f-tryb", "tryb"], ["f-status", "status"], ["f-portal", "portal"]])
+    $(id).addEventListener("change", (e) => { F[k] = e.target.value; changed(); });
+  $("tabs").addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b || b.dataset.b === F.box) return;
+    if (b.dataset.b === "exp") { F.statusAkt = F.status; F.status = "all"; F.nowe = false; } else F.status = F.statusAkt || DEFAULTS.status;
+    F.box = b.dataset.b; changed();
+  });
+  $("f-reset").addEventListener("click", () => { const b = F.box; F = Object.assign({}, DEFAULTS, { box: b }, b === "exp" ? { status: "all" } : {}); changed(); });
+  window.addEventListener("hashchange", route);
+  setInterval(() => { const day = today() !== TODAY; TODAY = today(); if (day && detailId == null) renderList(); }, 60000);
+
+  // ---------- dane: oferty i przebiegi z plików dziennych agenta (pliki.json + dni/*.json).
+  // Wersja GitHub Pages (16.12.2026): statusy i notatki w pamięci przeglądarki (localStorage) – zamiast bazy strony w claude.ai,
+  // która wymagała logowania. Ten sam interfejs co baza (collection/doc/set/delete/onSnapshot), żeby reszta kodu się nie zmieniła.
+  function localDb() {
+    const K = "radar-zony-db-", subs = {};
+    localStorage.setItem(K + "test", "1"); localStorage.removeItem(K + "test");  // rzuci wyjątek, gdy przeglądarka nie pozwala
+    const read = (c) => { try { const m = JSON.parse(localStorage.getItem(K + c) || "{}"); return m && typeof m === "object" ? m : {}; } catch (e) { return {}; } };
+    const emit = (c) => { const docs = Object.entries(read(c)).map(([id, v]) => ({ id, exists: true, data: () => v })); (subs[c] || []).forEach((f) => f({ docs, metadata: { fromCache: false } })); };
+    const put = (c, fn) => new Promise((ok, no) => { try { const m = read(c); fn(m); localStorage.setItem(K + c, JSON.stringify(m)); ok(); setTimeout(() => emit(c), 0); } catch (e) { no(e); } });
+    return { collection: (c) => ({
+      doc: (id) => ({ set: (v) => put(c, (m) => { m[id] = v; }), delete: () => put(c, (m) => { delete m[id]; }) }),
+      onSnapshot: (f) => { (subs[c] = subs[c] || []).push(f); setTimeout(() => emit(c), 0); }
+    }) };
+  }
+  function refresh() {
+    renderRun(); renderSources();
+    if (detailId) { const o = offers.find((x) => x.id === detailId); if (o) updateStatusUI(o, true); }
+    else route();
+  }
+  syncInputs(); renderSources(); renderList();
+  (async () => {
+    try { db = localDb(); } catch (e) { db = null; }
+    if (!db) { dbState = "off"; refresh(); return; }
+    const timer = setTimeout(() => { if (dbState === "loading") { dbState = "slow"; refresh(); } }, 10000);
+    const fail = () => { clearTimeout(timer); dbState = "error"; refresh(); };
+    db.collection("statusy").onSnapshot((snap) => {
+      const m = {}; snap.docs.forEach((d) => { if (d.exists) m[d.id] = d.data(); }); statuses = m;
+      if (!snap.metadata.fromCache) { clearTimeout(timer); dbState = "ok"; }
+      refresh();
+    }, fail);
+    db.collection("portale").onSnapshot((snap) => {
+      const l = []; snap.docs.forEach((d) => { if (d.exists) l.push(Object.assign({}, d.data(), { id: d.id })); }); portals = l;
+      renderSources();
+    }, fail);
+  })();
+  const getJSON = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
+  getJSON("pliki.json").then((p) => (p && Array.isArray(p.pliki) ? p.pliki : []), () => [])
+    .then((pliki) => Promise.all(pliki.filter((u) => /^dni\/[\w-]+\.json$/.test(u)).map((u) => getJSON(u).catch(() => []))))
+    .then((parts) => {
+      const map = new Map(), r = [];
+      for (const arr of parts) for (const x of Array.isArray(arr) ? arr : []) {
+        if (x && x._przebieg) r.push(x._przebieg);
+        else if (x && x.id && x.added) map.set(x.id, x);  // późniejszy plik zastępuje wcześniejszy wiersz o tym samym id
+      }
+      offers = Array.from(map.values()); runs = r;
+      byKey = {}; for (const o of offers) byKey[key(o)] = o;
+      lastBatch = offers.reduce((m, o) => (o.added > m ? o.added : m), "");
+      dataState = "ok"; syncPortalOptions(); refresh();
+    }).catch(() => { dataState = "error"; refresh(); });
+}
+</script>
+</body>
+</html>

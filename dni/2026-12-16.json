@@ -1,0 +1,221 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-16T09:10",
+"nowe": 5,
+"pominiete": 1,
+"wyszukiwan": 5,
+"podsumowanie": "Znaleziono 5 nowych ofert (1 bardzo dobra: Trading Director w Nigel Wright, UK; 2 dobre) – większość oceniona z opisu wyszukiwarki, bo strony blokują pobieranie. Brak portali i statusów od niej, więc nic nowego do nauki.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna",
+"stan": "działa",
+"uwaga": "oferty UK i USA",
+"ofert": 5
+},
+{
+"id": "",
+"nazwa": "LinkedIn Jobs",
+"stan": "brak wyników",
+"uwaga": "wyszukiwarka nie zwraca ogłoszeń LinkedIn",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Seek (Australia)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "tylko strony kategorii, brak konkretnych ogłoszeń",
+"ofert": 0
+}
+]
+}
+},
+{
+"id": "zbb1e5d37d2",
+"title": "Director, Global Pork Products",
+"employer": "AJC International",
+"place": "Atlanta, USA",
+"country": "USA",
+"mode": "biuro",
+"salary": "",
+"url": "https://www.tealhq.com/job/director-global-pork-products_7ea1a1298c45b313a1aed6083f5759651fb35",
+"portal": "Teal",
+"posted": "",
+"expires": "",
+"rating": "dobre",
+"note": "Dyrektor globalnego handlu wieprzowiną – ustala strategię handlową, wymaga ok. 10 lat doświadczenia i do 40% podróży. Treści nie pobrano (403), ocena z opisu wyszukiwarki; nieznany tryb pracy, wiza i relokacja niepotwierdzone. Nieznana data publikacji.",
+"query": "protein trading director beef pork poultry international sales job",
+"added": "2026-12-15",
+"addedAt": "2026-12-15T09:03:01+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "zcf0fc48027",
+"title": "Head of Procurement (beef, global sourcing)",
+"employer": "nieznany (zintegrowany pionowo producent wołowiny)",
+"place": "Australia",
+"country": "Australia",
+"mode": "relokacja",
+"salary": "",
+"url": "https://www.jobsfor.com.au/jobs/167412809-head-of-procurement",
+"portal": "JobsFor",
+"posted": "",
+"expires": "",
+"rating": "ambitne",
+"note": "Nowa rola kierownicza w zakupach, szuka globalnych źródeł zaopatrzenia dla firmy wołowej; blisko profilu po stronie zakupów, ale to praca na miejscu w Australii. Treści nie pobrano (403), ocena z opisu wyszukiwarki; wiza i relokacja niepotwierdzone, nieznana aktualność.",
+"query": "global meat sourcing director job Seek Australia",
+"added": "2026-12-15",
+"addedAt": "2026-12-15T09:03:01+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "zb170877b5a",
+"title": "Trading Director",
+"employer": "Nigel Wright Group (rekruter; klient: hurtowy handlarz białkiem 100 mln+ GBP)",
+"place": "okolice Londynu, Wielka Brytania",
+"country": "Wielka Brytania",
+"mode": "nieznany",
+"salary": "GBP 100,000–150,000 rocznie + nielimitowany bonus",
+"url": "https://huntukvisasponsors.com/job/trading-director-at-nigel-wright-group-6drlivzsteum",
+"portal": "huntukvisasponsors / Nigel Wright",
+"posted": "",
+"expires": "",
+"rating": "bardzo-dobre",
+"note": "Stanowisko dyrektorskie, raportuje do CEO, handel wołowiną i drobiem (także jagnięcina, wieprzowina) – bardzo blisko profilu. Treści nie pobrano (403), ocena z opisu wyszukiwarki; tryb pracy i pomoc w wizie niepotwierdzone, data publikacji nieznana – sprawdzić aktualność.",
+"query": "protein trading commercial director beef pork poultry job UK",
+"added": "2026-12-16",
+"addedAt": "2026-12-16T09:02:49+01:00",
+"hasText": true,
+"sections": [
+{
+"t": "Opis z wyszukiwarki",
+"lines": [
+"• Trading Director reporting to the CEO of a £100m+ wholesale protein trader",
+"• Verifiable extensive protein trading experience (beef/poultry); also lamb and pork",
+"• £100,000–£150,000 plus uncapped bonus"
+]
+}
+],
+"fetched": "2026-12-16"
+},
+{
+"id": "za75b1b19f6",
+"title": "Trading Director – Pork Division",
+"employer": "Sofina Foods Europe",
+"place": "Malton, Yorkshire, Wielka Brytania",
+"country": "Wielka Brytania",
+"mode": "biuro",
+"salary": "",
+"url": "https://jobs.jobg8.com/jobs/trading-director-in-malton-yorkshire-united-kingdom/4658-29424906873F",
+"portal": "jobg8 / career.io",
+"posted": "",
+"expires": "",
+"rating": "dobre",
+"note": "Dyrektor handlu w dywizji wieprzowiny: negocjowanie i pośrednictwo w kontraktach krajowych i międzynarodowych – pasuje rangą i branżą, ale jeden gatunek mięsa i raczej praca na miejscu. Treści nie pobrano (403), ocena z opisu wyszukiwarki; aktualność niepotwierdzona.",
+"query": "meat trading director remote job",
+"added": "2026-12-16",
+"addedAt": "2026-12-16T09:02:49+01:00",
+"hasText": true,
+"sections": [
+{
+"t": "Opis z wyszukiwarki",
+"lines": [
+"• Negotiating and brokering high-value pork trading contracts across domestic and international suppliers",
+"• Proven experience in pork or commodity trading and brokering within food industry"
+]
+}
+],
+"fetched": "2026-12-16"
+},
+{
+"id": "zf07a4eaadc",
+"title": "Senior Trader (meat, incl. poultry)",
+"employer": "nieznany (DWP Find a Job)",
+"place": "Wielka Brytania",
+"country": "Wielka Brytania",
+"mode": "nieznany",
+"salary": "",
+"url": "https://findajob.dwp.gov.uk/details/16056694",
+"portal": "DWP Find a Job",
+"posted": "",
+"expires": "",
+"rating": "dobre",
+"note": "Członek zespołu kierownictwa handlowego: strategia zakupów mięsa i sprzedaż na rynek brytyjski. Poziom senior trader, nie dyrektor. Treści nie pobrano (timeout); wcześniejsze wyniki sugerowały, że podobne ogłoszenie mogło być już zamknięte – sprawdzić aktualność.",
+"query": "protein trading commercial director beef pork poultry job UK",
+"added": "2026-12-16",
+"addedAt": "2026-12-16T09:02:49+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "za5138b0da0",
+"title": "Director of Procurement - Meat Manufacturing",
+"employer": "Cesna Recruitment",
+"place": "Troy, USA",
+"country": "USA",
+"mode": "biuro",
+"salary": "USD 120,000–150,000 (rocznie, jak w ogłoszeniu)",
+"url": "https://apply.workable.com/cesna-group-2/jobs/view/9C6178E109.md",
+"portal": "Workable",
+"posted": "2026-06-12",
+"expires": "",
+"rating": "slabe",
+"note": "Dyrektor zakupów w zakładzie produkcji mięsa, praca na miejscu w USA, z udziałem hali produkcyjnej i HACCP/USDA; to zakupy dla produkcji, nie międzynarodowy trading. Ogłoszenie z czerwca 2026, może być nieaktualne; brak wzmianki o relokacji.",
+"query": "global meat sourcing director LinkedIn jobs December 2026",
+"added": "2026-12-16",
+"addedAt": "2026-12-16T09:02:49+01:00",
+"hasText": true,
+"sections": [
+{
+"t": "Responsibilities",
+"lines": [
+"• Develop and execute procurement strategies aligned with production demands",
+"• Source and negotiate contracts for meat products, ingredients, packaging",
+"• Manage and develop the procurement team"
+]
+},
+{
+"t": "Requirements",
+"lines": [
+"• 7–10+ years procurement experience, 3–5 in leadership",
+"• Direct experience in meat/food manufacturing required",
+"• Knowledge of USDA, FDA, HACCP, SQF/BRC"
+]
+},
+{
+"t": "Benefits",
+"lines": [
+"• Performance bonus, health insurance, 401(k)"
+]
+}
+],
+"fetched": "2026-12-16"
+},
+{
+"id": "z17b666365b",
+"title": "Director of Strategic Sourcing – Beef, Pork Europe",
+"employer": "McDonald's",
+"place": "Europa (lokalizacja niepotwierdzona)",
+"country": "",
+"mode": "nieznany",
+"salary": "",
+"url": "https://themuse.com/jobs/mcdonalds/director-of-strategic-sourcing-beef-pork-europe",
+"portal": "The Muse",
+"posted": "",
+"expires": "",
+"rating": "ambitne",
+"note": "Dyrektorskie stanowisko zakupowe wołowiny i wieprzowiny w Europie w globalnym zespole korporacji – branża i poziom pasują, ale to korporacyjny sourcing, nie trading, a wymagania nieznane. Treści nie pobrano (403), ocena z opisu wyszukiwarki; aktualność niepotwierdzona.",
+"query": "global meat sourcing director LinkedIn jobs December 2026",
+"added": "2026-12-16",
+"addedAt": "2026-12-16T09:02:49+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
