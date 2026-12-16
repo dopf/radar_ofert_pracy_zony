@@ -389,7 +389,7 @@ textarea { font: inherit; font-size: 16px; color: var(--ink); background: var(--
       const ag = info ? el("span", { class: "ag" }, el("b", { text: "Agent: " }), [info.stan, info.ofert != null ? info.ofert + " " + plural(Number(info.ofert), "oferta", "oferty", "ofert") : "", info.uwaga].filter(Boolean).join(" · "))
         : el("span", { class: "ag", text: pending ? "Agent uwzględni ten wpis przy najbliższym wyszukiwaniu (9:00)." : "Agent nie zgłosił jeszcze wyniku dla tego wpisu." });
       const del = el("button", { type: "button", class: "btn del", "aria-label": "Usuń: " + (p.adres || "") }, "Usuń");
-      del.disabled = off;
+      del.style.display = "none";  // usuwanie przez formularz („Przestań tu szukać”)
       del.addEventListener("click", () => {
         if (!del.classList.contains("warn")) { del.classList.add("warn"); del.textContent = "Na pewno usunąć?"; setTimeout(() => { del.classList.remove("warn"); del.textContent = "Usuń"; }, 5000); return; }
         del.disabled = true; del.textContent = "Usuwam…";
@@ -702,12 +702,9 @@ textarea { font: inherit; font-size: 16px; color: var(--ink); background: var(--
       if (!snap.metadata.fromCache) { clearTimeout(timer); dbState = "ok"; }
       refresh();
     }, fail);
-    db.collection("portale").onSnapshot((snap) => {
-      const l = []; snap.docs.forEach((d) => { if (d.exists) l.push(Object.assign({}, d.data(), { id: d.id })); }); portals = l;
-      renderSources();
-    }, fail);
   })();
   const getJSON = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
+  getJSON("portale.json").then((l) => { portals = Array.isArray(l) ? l.filter((p) => p && p.adres) : []; renderSources(); }, () => {});
   getJSON("pliki.json").then((p) => (p && Array.isArray(p.pliki) ? p.pliki : []), () => [])
     .then((pliki) => Promise.all(pliki.filter((u) => /^dni\/[\w-]+\.json$/.test(u)).map((u) => getJSON(u).catch(() => []))))
     .then((parts) => {
