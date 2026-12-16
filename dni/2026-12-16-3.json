@@ -1,0 +1,111 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-16T17:00",
+"nowe": 4,
+"pominiete": 1,
+"wyszukiwan": 1,
+"podsumowanie": "Przebieg dodający oferty bez daty po zmianie reguły przez Rafała: dodano Head of Category Meat (Rijad) oraz trzy wcześniej pominięte oferty (Wietnam, Dubaj, Melbourne); wszystkie bez potwierdzonej daty. Oferta Robert Walters Japan jest już usunięta (410).",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna (JobLeads, Bayt, GulfTalent)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "JobLeads blokuje pobieranie (403)",
+"ofert": 1
+},
+{
+"id": "",
+"nazwa": "CareerViet / Naukrigulf / JobAdder",
+"stan": "tylko wyszukiwarka",
+"uwaga": "nieczytelna treść, timeout, lista zamiast ogłoszenia",
+"ofert": 3
+}
+]
+}
+},
+{
+"id": "z7b738e40de",
+"title": "Country Manager – Meat Trading Vietnam",
+"employer": "PinkPacker",
+"place": "Wietnam",
+"country": "Wietnam",
+"mode": "relokacja",
+"salary": "",
+"url": "https://careerviet.vn/en/search-job/country-manager-meat-trading-vietnam.35C8D90A.html",
+"portal": "CareerViet",
+"posted": "",
+"expires": "",
+"rating": "dobre",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Kierownik krajowy w handlu mięsem w Wietnamie – pasuje do branży i do trybu (praca na miejscu w Azji). Treść strony nieczytelna (binarna), ocena z opisu wyszukiwarki. Daty brak; wyszukiwarka tylko sugerowała rok 2025 – to domysł. Wiza i język wietnamski: niepotwierdzone.",
+"query": "meat trading Vietnam",
+"added": "2026-12-16",
+"addedAt": "2026-12-16T15:57:34+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "zfd0060bbca",
+"title": "Procurement Manager – Meat / Protein Category",
+"employer": "Sahar Enterprises LLC",
+"place": "Dubaj, ZEA",
+"country": "Zjednoczone Emiraty Arabskie",
+"mode": "relokacja",
+"salary": "",
+"url": "https://www.naukrigulf.com/procurement-manager-meat-protein-category-jobs-in-dubai-uae-in-sahar-enterprises-llc-3-to-8-years-n-cd-243156-jid-160326000656",
+"portal": "Naukrigulf",
+"posted": "",
+"expires": "",
+"rating": "dobre",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Zakupy mięsa i białka w Dubaju; wymagane 3–8 lat doświadczenia, więc poziom raczej niższy niż dyrektorski. Strony nie pobrano (timeout). Daty brak – numer ogłoszenia wygląda jak marzec 2026, ale to tylko domysł. Wiza: niepotwierdzone.",
+"query": "procurement manager meat protein Dubai",
+"added": "2026-12-16",
+"addedAt": "2026-12-16T15:57:34+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "zd8cfcb6a70",
+"title": "Export Sales Manager – Beef Industry",
+"employer": "Agricultural Appointments",
+"place": "Port Melbourne, Australia",
+"country": "Australia",
+"mode": "relokacja",
+"salary": "",
+"url": "https://clientapps.jobadder.com/77018/agricultural-appointments/898174/export-sales-manager-beef-industry-port-melbourne",
+"portal": "JobAdder (Agricultural Appointments)",
+"posted": "",
+"expires": "",
+"rating": "dobre",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Sprzedaż eksportowa wołowiny w Australii. Pobrany adres zwraca tylko listę ofert (bez tego ogłoszenia, lista pochodzi z grudnia 2026), więc nie da się potwierdzić, że oferta jest otwarta, ani jej daty. Poziom managera, nie dyrektora. Wiza: niepotwierdzone.",
+"query": "export sales manager beef Australia",
+"added": "2026-12-16",
+"addedAt": "2026-12-16T15:57:34+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "za23327203d",
+"title": "Head of Category - Meat",
+"employer": "duża firma FMCG (nazwa niepodana)",
+"place": "Rijad, Arabia Saudyjska",
+"country": "Arabia Saudyjska",
+"mode": "relokacja",
+"salary": "SAR 150,000 - 200,000 (okres niepodany w opisie wyszukiwarki)",
+"url": "https://www.jobleads.com/sa/job/head-of-category-meat--riyadh--e531d9cf96369e777d6c085b0d3bb6d93",
+"portal": "JobLeads / Bayt / GulfTalent",
+"posted": "",
+"expires": "",
+"rating": "bardzo-dobre",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Stanowisko kierownicze za całą kategorię mięsa (budżet, ceny, zyskowność, zespoły); wymagane 20 lat w FMCG, w tym 15 w mięsie. Strony nie pobrano (403) – opis z wyszukiwarki, która podaje tylko, że ogłoszenie ma ponad 30 dni (nie wiadomo, czy otwarte). Wiza i język: niepotwierdzone.",
+"query": "Head of Category Meat Riyadh",
+"added": "2026-12-16",
+"addedAt": "2026-12-16T15:57:34+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
