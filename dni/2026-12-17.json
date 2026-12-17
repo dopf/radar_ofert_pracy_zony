@@ -1,0 +1,104 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-17T09:30",
+"nowe": 3,
+"pominiete": 1,
+"wyszukiwan": 7,
+"podsumowanie": "Siedem zapytań (ogólne, UK, Australia, Singapur, Dubaj, Hongkong) dało 3 nowe oferty bez daty (Meat Trader AJC Hongkong, Commodity Sales Manager USA zdalnie, Wellcome – słabe) i 1 zamkniętą pominiętą. Brak nowych portali i statusów do nauki.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna",
+"stan": "tylko wyszukiwarka",
+"uwaga": "monster 403, ctgoodjobs 405, expertini bez opisu",
+"ofert": 2
+},
+{
+"id": "",
+"nazwa": "Hongkong (CTgoodjobs)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "pobieranie 405",
+"ofert": 1
+},
+{
+"id": "",
+"nazwa": "Seek Australia",
+"stan": "brak wyników",
+"uwaga": "tylko listy i stare PDF-y",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Singapur / Dubaj",
+"stan": "brak wyników",
+"uwaga": "brak ofert dyrektorskich; talentmate zamknięta",
+"ofert": 0
+}
+]
+}
+},
+{
+"id": "z27cc49a041",
+"title": "Meat Trader",
+"employer": "AJC International",
+"place": "Hongkong",
+"country": "Hongkong",
+"mode": "relokacja",
+"salary": "",
+"url": "https://expertini.work/result/work-ajc-international-meat-trader-hong-kong-ajc-international-a82446ce2b9c-hong-kong",
+"portal": "Expertini",
+"posted": "",
+"expires": "",
+"rating": "dobre",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Handel mięsem u dużego międzynarodowego dystrybutora białka, ale to stanowisko tradera, nie dyrektorskie. Treści nie pobrano (strona agregatora bez opisu) – nie wiadomo nic o wizie, wymaganiach ani dacie.",
+"query": "meat trader job Hong Kong",
+"added": "2026-12-17",
+"addedAt": "2026-12-17T09:01:59+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "z1209856f5b",
+"title": "Commodity Sales Manager",
+"employer": "Judge Group",
+"place": "Remote, USA",
+"country": "USA",
+"mode": "zdalnie",
+"salary": "110 000–140 000 USD rocznie",
+"url": "https://www.monster.com/job-openings/commodity-sales-manager--dd019033-51e3-4282-b4ce-923f8db95de1",
+"portal": "Monster",
+"posted": "",
+"expires": "",
+"rating": "dobre",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Zdalne stanowisko kierownicze w sprzedaży commodity w branży mięsnej (wymagane 5+ lat w przetwórstwie mięsa, drobiu lub ubojni). Treści nie pobrano (403), ocena z opisu wyszukiwarki; wymagana prawdopodobnie zgoda na pracę w USA – niepotwierdzone. Daty nie ustalono.",
+"query": "meat trading director remote job",
+"added": "2026-12-17",
+"addedAt": "2026-12-17T09:01:59+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "zbd925362ae",
+"title": "Commercial Manager, Meat",
+"employer": "Wellcome",
+"place": "Hongkong",
+"country": "Hongkong",
+"mode": "relokacja",
+"salary": "",
+"url": "https://jobs.ctgoodjobs.hk/job/09479670/commercial-manager-meat",
+"portal": "CTgoodjobs",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Zarządzanie kategorią mięsa w sieci supermarketów (detal), nie międzynarodowy handel mięsem. Treści nie pobrano (405). Daty nie ustalono.",
+"query": "meat trader job Hong Kong",
+"added": "2026-12-17",
+"addedAt": "2026-12-17T09:01:59+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
