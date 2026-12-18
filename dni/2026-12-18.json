@@ -1,0 +1,153 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-18T09:30",
+"nowe": 5,
+"pominiete": 5,
+"wyszukiwan": 10,
+"podsumowanie": "Dodano 5 ofert bez daty, wszystkie ocenione jako słabe (poziom managera/tradera, nie dyrektora); nic dyrektorskiego dziś nie znaleziono. Brak statusów i portali żony – nic nowego do nauki.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna",
+"stan": "tylko wyszukiwarka",
+"uwaga": "oferty głównie agregatory i stare PDF-y",
+"ofert": 2
+},
+{
+"id": "",
+"nazwa": "GulfTalent / jobxdubai",
+"stan": "tylko wyszukiwarka",
+"uwaga": "pobieranie 403",
+"ofert": 2
+},
+{
+"id": "",
+"nazwa": "Seek Australia",
+"stan": "brak wyników",
+"uwaga": "tylko strony list i stare ogłoszenia",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Michael Page (Singapur, Hongkong, Filipiny)",
+"stan": "brak wyników",
+"uwaga": "oferty z 2026 starsze niż 60 dni albo poniżej poziomu",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Epicareer / JobStreet Malezja",
+"stan": "tylko wyszukiwarka",
+"uwaga": "522 przy pobieraniu",
+"ofert": 1
+}
+]
+}
+},
+{
+"id": "zff53560720",
+"title": "Food Trading Manager",
+"employer": "Al-Futtaim Group",
+"place": "Dubaj, ZEA",
+"country": "ZEA",
+"mode": "relokacja",
+"salary": "",
+"url": "https://www.gulftalent.com/uae/jobs/food-trading-manager-627782",
+"portal": "GulfTalent",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Stanowisko menedżerskie w handlu żywnością dla regionu MENA, nie wprost mięsem i poniżej poziomu dyrektorskiego. Treści nie pobrano (403), ocena z opisu wyszukiwarki; nie wiadomo, czy jest sponsoring wizy. Daty nie ustalono.",
+"query": "meat trading manager Dubai Bayt GulfTalent 2026",
+"added": "2026-12-18",
+"addedAt": "2026-12-18T13:21:31+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "zc0606eba71",
+"title": "Beef Sales Manager – Fresh & Frozen Meat",
+"employer": "Tahaluf Al'Ashiqqa Investment",
+"place": "Rijad, Arabia Saudyjska",
+"country": "Arabia Saudyjska",
+"mode": "relokacja",
+"salary": "",
+"url": "https://jobxdubai.com/jobs/li-4473612506-beef-sales-manager-fresh-frozen-meat.md",
+"portal": "jobxdubai",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Sprzedaż wołowiny (świeżej i mrożonej) – branża pasuje, ale poziom managera sprzedaży, nie dyrektora. Treści nie pobrano (403); wizy i języka nie sprawdzono. Daty nie ustalono.",
+"query": "meat trading manager Dubai Bayt GulfTalent 2026",
+"added": "2026-12-18",
+"addedAt": "2026-12-18T13:21:31+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "zc9b5406c8c",
+"title": "Commodity Meat Trader",
+"employer": "Andes Global Trading",
+"place": "Miami, USA",
+"country": "USA",
+"mode": "nieznany",
+"salary": "",
+"url": "https://andesglobaltradingllc.applytojob.com/apply/jobs/details/o6HPkgjJBK",
+"portal": "Andes Global Trading",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Handel mięsem, ale poziom tradera, nie dyrektora; wyszukiwarka opisuje jako remote, strona firmy pokazuje tylko listę ofert (m.in. Beef Purchasing Lead, Meat Trader USA/Mexico). Bez daty i bez szczegółów.",
+"query": "meat trading director remote job 2026",
+"added": "2026-12-18",
+"addedAt": "2026-12-18T13:21:31+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "za798eb4ead",
+"title": "Trader - Proteins - Meat/Seafood",
+"employer": "",
+"place": "Wielka Brytania",
+"country": "Wielka Brytania",
+"mode": "nieznany",
+"salary": "",
+"url": "https://jobs.thegrocer.co.uk/job/777831/trader-proteins-meat-seafood-/",
+"portal": "The Grocer Jobs",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Trader białka (mięso/owoce morza) w UK – branża pasuje, poziom niższy niż dyrektorski. Treści nie pobrano (403), pracodawcy i daty nie ustalono.",
+"query": "head of protein trading relocation United Kingdom job",
+"added": "2026-12-18",
+"addedAt": "2026-12-18T13:21:31+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "zbc4170ea14",
+"title": "Country Sales Manager (frozen meat import market, Malaysia)",
+"employer": "OIG",
+"place": "Malezja",
+"country": "Malezja",
+"mode": "relokacja",
+"salary": "",
+"url": "https://my.epicareer.com/job/24707744-country-sales-manager",
+"portal": "Epicareer",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Analiza rynku importu mrożonego mięsa w Malezji, wymaga 3–5 lat sprzedaży/tradingu białka zwierzęcego – branża pasuje, poziom managera. Treści nie pobrano (522); wizy i daty nie ustalono.",
+"query": "meat trader JobStreet Malaysia",
+"added": "2026-12-18",
+"addedAt": "2026-12-18T13:21:31+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
