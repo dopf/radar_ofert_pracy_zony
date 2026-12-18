@@ -1,0 +1,76 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-18T13:30",
+"nowe": 2,
+"pominiete": 5,
+"wyszukiwan": 6,
+"podsumowanie": "Brak ofert dyrektorskich w handlu mięsem. Dodano 2 oferty ocenione jako słabe (Malezja, Singapur – bez daty), 5 pominięto (usunięte, niedostępne lub nie z branży). Brak nowych portali i statusów do nauki.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna",
+"stan": "tylko wyszukiwarka",
+"uwaga": "głównie listy i stare ogłoszenia",
+"ofert": 2
+},
+{
+"id": "",
+"nazwa": "BeefCentral",
+"stan": "błąd",
+"uwaga": "404 dla Coles",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Workable",
+"stan": "działa",
+"uwaga": "wersja .md działa, oferta niepasująca",
+"ofert": 0
+}
+]
+}
+},
+{
+"id": "z8996f84e55",
+"title": "Country Sales Manager (frozen beef, pork, poultry imports)",
+"employer": "",
+"place": "Kuala Lumpur, Malezja",
+"country": "Malezja",
+"mode": "relokacja",
+"salary": "",
+"url": "https://jobleads.com/my/job/country-sales-manager--kuala-lumpur--e1dab31fd4f1dc0336840dd9d642738ee",
+"portal": "JobLeads",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Sprzedaż importowanego mrożonego mięsa w Malezji, ale poziom kierownika sprzedaży, nie dyrektora. Treści nie pobrano (opis z wyszukiwarki); sponsoring wizy i język nieznane.",
+"query": "meat trading JobStreet Malaysia Singapore director",
+"added": "2026-12-18",
+"addedAt": "2026-12-18T22:03:37+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "z9de89dd111",
+"title": "Commodity Specialist Trader – Livestock / Agriculture (meat and by-products)",
+"employer": "Manpower Singapore",
+"place": "Singapur",
+"country": "Singapur",
+"mode": "relokacja",
+"salary": "",
+"url": "https://www.foundit.sg/job/commodity-specialist-trader-livestock-agriculture-manpower-singapore-singapore-43358324",
+"portal": "foundit",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Trading mięsem i produktami ubocznymi (min. 3 lata), ale poziom tradera, nie dyrektora. Treści nie pobrano (opis z wyszukiwarki); sponsoring wizy nieznany.",
+"query": "meat trading JobStreet Malaysia Singapore director",
+"added": "2026-12-18",
+"addedAt": "2026-12-18T22:03:37+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
