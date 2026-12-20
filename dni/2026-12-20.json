@@ -1,0 +1,69 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-20T09:00",
+"nowe": 1,
+"pominiete": 3,
+"wyszukiwan": 7,
+"podsumowanie": "Dziś tylko jedna nowa oferta (Robert Walters, Tajlandia – mrożonki, ocena słaba); nic dyrektorskiego w handlu mięsem. Pominięto trzy: zamkniętą (Kerry), usuniętą (Michael Page) i starą (Ad Group).",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna / UK",
+"stan": "tylko wyszukiwarka",
+"uwaga": "same już znane oferty",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Seek / Beef Central (Australia)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "listy i PDF-y, nic nowego",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "JobsDB / CTgoodjobs (Hongkong)",
+"stan": "brak wyników",
+"uwaga": "znane oferty",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Japonia (CareerCross, Daijob)",
+"stan": "brak wyników",
+"uwaga": "oferty z 2025",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Wietnam / Tajlandia",
+"stan": "działa",
+"uwaga": "Robert Walters 403, Michael Page 410",
+"ofert": 1
+}
+]
+}
+},
+{
+"id": "zcbe32997ab",
+"title": "International Sales Director – Frozen Food",
+"employer": "Robert Walters Thailand",
+"place": "Bangkok, Tajlandia (zdalnie wg wyszukiwarki)",
+"country": "Tajlandia",
+"mode": "zdalnie",
+"salary": "THB 200,000–300,000 miesięcznie (wg wyszukiwarki)",
+"url": "https://www.robertwalters.co.th/sales/jobs/businessdevelopment/1866820-international-sales-director-frozen-food.html",
+"portal": "Robert Walters",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Stanowisko dyrektorskie, ale wg opisu z wyszukiwarki chodzi o mrożonki (frozen seafood), nie o handel mięsem. Strony nie pobrano (403), więc oceniono tylko z opisu; daty publikacji nie ustalono. Wizy i języka nie sprawdzono.",
+"query": "frozen meat trading director Vietnam OR Thailand job",
+"added": "2026-12-20",
+"addedAt": "2026-12-20T12:19:30+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
