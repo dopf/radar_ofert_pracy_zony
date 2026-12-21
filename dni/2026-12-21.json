@@ -1,0 +1,41 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-21T09:00",
+"nowe": 0,
+"pominiete": 1,
+"wyszukiwan": 7,
+"podsumowanie": "Siedem zapytań (ogólne, UK, Australia, Hongkong, Dubaj, Malezja) dało 9 kandydatów, z czego 8 już widziano; jedyna nowa (JBS Australia) jest usunięta. Nic nowego dyrektorskiego w handlu mięsem.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna",
+"stan": "działa",
+"uwaga": "same znane oferty",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Seek (Australia)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "listy i stare PDF",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "JobsDB / JobStreet",
+"stan": "tylko wyszukiwarka",
+"uwaga": "strony kategorii",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Bayt (Dubaj)",
+"stan": "brak wyników",
+"uwaga": "brak ofert mięsnych",
+"ofert": 0
+}
+]
+}
+}
+]
