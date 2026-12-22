@@ -1,0 +1,69 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-22T09:00",
+"nowe": 1,
+"pominiete": 1,
+"wyszukiwan": 7,
+"podsumowanie": "7 zapytań, 1 nowa oferta (Marmion Trading Expert, UK, ocena dobre, bez potwierdzonej daty) i 1 pominięta (Michael Page Filipiny – ogłoszenie usunięte, 410). Oferta Pink Packer Australia już była w bazie. Nic nowego dyrektorskiego w handlu mięsem.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna / UK",
+"stan": "działa",
+"uwaga": "Marmion – strona 403, ocena z opisu",
+"ofert": 1
+},
+{
+"id": "",
+"nazwa": "Seek (Australia)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "tylko listy kategorii, brak świeżych ofert dyrektorskich",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Beef Central",
+"stan": "działa",
+"uwaga": "oferta Pink Packer już w bazie",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Robert Walters Japan / Korea",
+"stan": "brak wyników",
+"uwaga": "oferty z 2025, niższy poziom",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "JobStreet Filipiny / Michael Page PH",
+"stan": "błąd",
+"uwaga": "Michael Page 410 – usunięte",
+"ofert": 0
+}
+]
+}
+},
+{
+"id": "z754be5d544",
+"title": "Trading Expert",
+"employer": "Marmion",
+"place": "North-East England, Wielka Brytania",
+"country": "Wielka Brytania",
+"mode": "relokacja",
+"salary": "£160,000 - £200,000 per annum DOE + performance bonus",
+"url": "https://www.seafoodsource.com/marmiom-trading-expert",
+"portal": "SeafoodSource",
+"posted": "",
+"expires": "",
+"rating": "dobre",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Stanowisko senior w globalnym handlu (ryby, mięso, drób wg podobnych ogłoszeń tej firmy), płaca wysoka, oferowana pomoc w relokacji lub sponsoring wizy dla właściwego kandydata. Strony nie udało się pobrać (403) – oceniono z opisu wyszukiwarki; zakres mięsa i aktualność niepotwierdzone (poprzednie ogłoszenie Marmion – Global Trading Director – za…",
+"query": "head of meat trading relocation United Kingdom job",
+"added": "2026-12-22",
+"addedAt": "2026-12-22T09:01:23+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
