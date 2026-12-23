@@ -1,0 +1,48 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-23T09:30",
+"nowe": 0,
+"pominiete": 5,
+"wyszukiwan": 6,
+"podsumowanie": "Dziś 6 zapytań: z 10 kandydatów 5 już znano, a 5 nowych odpadło (recykling plastiku, wygasła, usunięta lub niepobrana). Nic dyrektorskiego w handlu mięsem. Brak statusów i portali od żony, więc nic nowego do nauki.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna (zdalnie, UK)",
+"stan": "działa",
+"uwaga": "głównie te same oferty co wcześniej",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Seek (Australia)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "tylko listy kategorii i stare PDF-y",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Dubaj (GulfTalent, Talentmate, Qureos)",
+"stan": "działa",
+"uwaga": "Qureos – oferta wygasła",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Hongkong / Wietnam",
+"stan": "działa",
+"uwaga": "Avomind to plastik; Aartsen 404",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Japonia / Chiny",
+"stan": "brak wyników",
+"uwaga": "oferty z 2025",
+"ofert": 0
+}
+]
+}
+}
+]
