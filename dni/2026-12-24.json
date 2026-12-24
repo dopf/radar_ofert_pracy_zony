@@ -1,0 +1,62 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-24T09:58",
+"nowe": 1,
+"pominiete": 3,
+"wyszukiwan": 7,
+"podsumowanie": "Nic dyrektorskiego w handlu mięsem. Dodano jedną ofertę Meat Trader (UK, bez daty, słabe); 5 z 9 kandydatów już widziano, 3 pominięto (duplikat, zamknięta, inna branża).",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna / UK",
+"stan": "tylko wyszukiwarka",
+"uwaga": "The Grocer i GulfTalent blokują pobieranie (403)",
+"ofert": 1
+},
+{
+"id": "",
+"nazwa": "Seek / Beef Central (Australia)",
+"stan": "brak wyników",
+"uwaga": "tylko listy kategorii i stare PDF-y; Pink Packer już w bazie",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Azja (Japonia, Korea)",
+"stan": "brak wyników",
+"uwaga": "oferty z 2025 lub wymagany japoński",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Dubaj (GulfTalent, Talentmate)",
+"stan": "brak wyników",
+"uwaga": "talentmate działa, oferta zamknięta",
+"ofert": 0
+}
+]
+}
+},
+{
+"id": "z1b325af8ec",
+"title": "Meat Trader",
+"employer": "",
+"place": "Wielka Brytania",
+"country": "Wielka Brytania",
+"mode": "nieznany",
+"salary": "",
+"url": "https://jobs.thegrocer.co.uk/job/783164/meattrader/",
+"portal": "The Grocer Jobs",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Treści nie pobrano (403), ocena z opisu wyszukiwarki: stanowisko traderskie, nie dyrektorskie; pracodawcy, daty ani warunków relokacji nie udało się potwierdzić.",
+"query": "head of meat trading job relocation United Kingdom",
+"added": "2026-12-24",
+"addedAt": "2026-12-24T09:58:02+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
