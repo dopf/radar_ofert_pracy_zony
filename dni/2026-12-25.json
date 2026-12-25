@@ -1,0 +1,55 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-25T09:30",
+"nowe": 1,
+"pominiete": 2,
+"wyszukiwan": 6,
+"podsumowanie": "Sześć zapytań dało jedną nową ofertę (Cargill Proteins Trader, Bangkok, ocena słaba) i dwie pominięte strony list. Nic dyrektorskiego w handlu mięsem; reszta kandydatów była już widziana.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna / zdalnie",
+"stan": "tylko wyszukiwarka",
+"uwaga": "Virtual Vocations zwraca listy, nie ogłoszenia",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Cargill Careers",
+"stan": "błąd",
+"uwaga": "błąd certyfikatu przy pobieraniu",
+"ofert": 1
+},
+{
+"id": "",
+"nazwa": "Seek / JobsDB / Michael Page",
+"stan": "brak wyników",
+"uwaga": "tylko listy lub już widziane oferty",
+"ofert": 0
+}
+]
+}
+},
+{
+"id": "z5e25392067",
+"title": "Proteins Trader",
+"employer": "Cargill",
+"place": "Bangkok, Tajlandia",
+"country": "Tajlandia",
+"mode": "relokacja",
+"salary": "",
+"url": "https://careers.cargill.com/en/job/bangkok/proteins-trader/23251/77903715920",
+"portal": "Cargill",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Treści nie pobrano (błąd certyfikatu), ocena z opisu wyszukiwarki: stanowisko traderskie (min. 2 lata doświadczenia), więc za niski poziom; nie wiadomo, czy chodzi o białko zwierzęce czy roślinne. Sponsoring wizy i język niepotwierdzone. Daty nie udało się ustalić.",
+"query": "protein trading director job Vietnam OR Malaysia OR Indonesia",
+"added": "2026-12-25",
+"addedAt": "2026-12-25T13:28:09+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
