@@ -1,0 +1,69 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-26T09:40",
+"nowe": 1,
+"pominiete": 1,
+"wyszukiwan": 6,
+"podsumowanie": "Sześć zapytań dało 8 kandydatów, z czego 6 już znano. Dodano jedną ofertę (Trading Manager w Hongkongu, ocena słabe), jedną pominięto (Riyad – 404). Nic dyrektorskiego w handlu mięsem. Brak nowych portali i statusów do nauki.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna / remote",
+"stan": "tylko wyszukiwarka",
+"uwaga": "te same oferty co wcześniej",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Seek (Australia)",
+"stan": "brak wyników",
+"uwaga": "tylko listy kategorii i stare PDF-y",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "JobsDB / HK Engage (Hongkong)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "hkengage.gov.hk – błąd SSL przy pobieraniu",
+"ofert": 1
+},
+{
+"id": "",
+"nazwa": "JobStreet (Wietnam, Filipiny)",
+"stan": "brak wyników",
+"uwaga": "głównie rzeźnicy; PinkPacker już w bazie",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Bayt / GulfTalent (Rijad, Dubaj)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "careers-page.com 404",
+"ofert": 0
+}
+]
+}
+},
+{
+"id": "zd1f3fd0d27",
+"title": "Trading Manager (food commodities)",
+"employer": "JPC Texson",
+"place": "Lai Chi Kok, Hongkong",
+"country": "Hongkong",
+"mode": "relokacja",
+"salary": "",
+"url": "https://www.hkengage.gov.hk/en/jobs/7190077",
+"portal": "HK Engage",
+"posted": "2026-12-12",
+"expires": "",
+"rating": "slabe",
+"note": "Handel międzynarodowy towarami spożywczymi (nie wyłącznie mięsem), stanowisko menedżerskie na miejscu w Hongkongu. Treści nie pobrano (błąd certyfikatu SSL) – ocena z opisu wyszukiwarki; data „Published 2 weeks ago” przeliczona na ok. 12.12.2026. Nie wiadomo, czy jest sponsoring wizy ani czy wymagany jest kantoński/mandaryński.",
+"query": "meat trading manager job Hong Kong JobsDB",
+"added": "2026-12-26",
+"addedAt": "2026-12-26T10:31:54+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
