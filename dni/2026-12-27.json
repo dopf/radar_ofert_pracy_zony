@@ -1,0 +1,79 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-27T09:55",
+"nowe": 1,
+"pominiete": 7,
+"wyszukiwan": 10,
+"podsumowanie": "Dodano 1 ofertę (Global Purchasing Director – Meat, Bangkok, ocena ambitne, bez daty). Nic dyrektorskiego w handlu mięsem; Michael Page HK/SG/PH miały tylko oferty z 2026 starsze niż 60 dni.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna / UK",
+"stan": "tylko wyszukiwarka",
+"uwaga": "głównie stare lub już widziane oferty",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Seek Australia",
+"stan": "tylko wyszukiwarka",
+"uwaga": "tylko listy kategorii",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "careers-page.com",
+"stan": "działa",
+"uwaga": "treść ogłoszeń się pobiera",
+"ofert": 1
+},
+{
+"id": "",
+"nazwa": "Randstad / Cargill / DWP",
+"stan": "błąd",
+"uwaga": "410, strona główna, RemoteDisconnected",
+"ofert": 0
+}
+]
+}
+},
+{
+"id": "z22d3ae826a",
+"title": "Global Purchasing Director (Meat Product)",
+"employer": "Kate Worthington (rekrutacja dla sieci handlowej)",
+"place": "Bangkok, Tajlandia",
+"country": "Tajlandia",
+"mode": "relokacja",
+"salary": "",
+"url": "https://careers-page.com/kate-worthington/job/LRY483V6",
+"portal": "careers-page.com (Kate Worthington)",
+"posted": "",
+"expires": "",
+"rating": "ambitne",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Dyrektor zakupów globalnych dla mięsa (strategia zakupów, relacje z dostawcami, 7–10 lat doświadczenia i 3–5 lat zarządzania zespołem), ale to rola detalisty (merchandising, półki), nie trading międzynarodowy. Brak informacji o wizie i relokacji oraz o języku; daty publikacji nie udało się ustalić.",
+"query": "meat trading manager job Vietnam Thailand Indonesia",
+"added": "2026-12-27",
+"addedAt": "2026-12-27T10:54:11+01:00",
+"hasText": true,
+"sections": [
+{
+"t": "Responsibilities",
+"lines": [
+"• Set up strategies for product development and management, selection standards, pricing, gross sales",
+"• Build and maintain relationships with top suppliers",
+"• Evaluate market trends and competitors; develop product management system",
+"• Advise and develop subordinates"
+]
+},
+{
+"t": "Qualifications",
+"lines": [
+"• Bachelor's or master's in Business Administration, Economics, Marketing or related",
+"• Minimum 7-10 years of experience in related field and 3-5 years of team management"
+]
+}
+],
+"fetched": "2026-12-27"
+}
+]
