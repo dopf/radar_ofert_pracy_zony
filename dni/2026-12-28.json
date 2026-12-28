@@ -1,0 +1,62 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-28T09:45",
+"nowe": 1,
+"pominiete": 2,
+"wyszukiwan": 8,
+"podsumowanie": "Dziś 8 zapytań (UK, Australia, Malezja, Wietnam, Dubaj, Indonezja/Filipiny). 6 z 9 kandydatów już znano; nowa tylko oferta juniorska w Malezji (słabe), dwie pominięte (usunięta i zamknięta). Nic dyrektorskiego w handlu mięsem.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna / UK",
+"stan": "tylko wyszukiwarka",
+"uwaga": "te same oferty co poprzednio",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Seek (Australia)",
+"stan": "brak wyników",
+"uwaga": "tylko listy kategorii",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "JobStreet / Malezja",
+"stan": "tylko wyszukiwarka",
+"uwaga": "rymnet nie do pobrania",
+"ofert": 1
+},
+{
+"id": "",
+"nazwa": "Talentmate (Dubaj)",
+"stan": "działa",
+"uwaga": "oferta zamknięta",
+"ofert": 0
+}
+]
+}
+},
+{
+"id": "z777bf7fd7c",
+"title": "Executive, Trading (Meat & Seafood)",
+"employer": "",
+"place": "Malezja",
+"country": "Malezja",
+"mode": "biuro",
+"salary": "",
+"url": "https://segi.rymnet.com/rcpJobDetail?jid=16",
+"portal": "rymnet",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Stanowisko juniorskie (wymagany dyplom, magazynowanie mrożonek) – za niski poziom. Strony nie udało się pobrać (błąd połączenia), ocena z opisu wyszukiwarki; daty, pracodawcy i wizy nie potwierdzono.",
+"query": "meat trading JobStreet Malaysia",
+"added": "2026-12-28",
+"addedAt": "2026-12-28T10:36:43+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
