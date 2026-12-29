@@ -1,0 +1,41 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-29T09:30",
+"nowe": 0,
+"pominiete": 7,
+"wyszukiwan": 8,
+"podsumowanie": "8 zapytań (UK, remote, Australia, Azja, Dubaj); 5 z 14 kandydatów już widziano, 7 nowych odpadło (zamknięte, 404, stare lub niezwiązane z handlem mięsem). Nic dyrektorskiego w handlu mięsem dziś nie wypłynęło.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna / UK",
+"stan": "tylko wyszukiwarka",
+"uwaga": "te same oferty co wcześniej",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Seek (Australia)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "tylko listy kategorii",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "JobStreet / Singapur / Hongkong",
+"stan": "brak wyników",
+"uwaga": "foundit.sg oferta zamknięta",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Bayt / Dubaj",
+"stan": "brak wyników",
+"uwaga": "brak ofert z mięsem",
+"ofert": 0
+}
+]
+}
+}
+]
