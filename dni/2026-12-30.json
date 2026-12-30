@@ -1,0 +1,90 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-30T09:30",
+"nowe": 2,
+"pominiete": 0,
+"wyszukiwan": 5,
+"podsumowanie": "Dziś 2 nowe oferty, obie słabe (zakupy detaliczne w Dubaju, zakupy białka w UK) i bez daty. Nic dyrektorskiego w handlu mięsem; 7 z 9 kandydatów już było w radarze.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna (remote)",
+"stan": "działa",
+"uwaga": "te same oferty co wcześniej",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Seek Australia",
+"stan": "tylko wyszukiwarka",
+"uwaga": "tylko listy kategorii",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "JobsDB Hongkong",
+"stan": "tylko wyszukiwarka",
+"uwaga": "listy i oferty niższego poziomu",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Bayt / Dubaj",
+"stan": "działa",
+"uwaga": "jobxdubai 403",
+"ofert": 1
+},
+{
+"id": "",
+"nazwa": "Wielka Brytania",
+"stan": "działa",
+"uwaga": "findajob timeout",
+"ofert": 1
+}
+]
+}
+},
+{
+"id": "z2af80011a3",
+"title": "Commercial Manager - Butchery",
+"employer": "Majid Al Futtaim",
+"place": "Dubaj, ZEA",
+"country": "Zjednoczone Emiraty Arabskie",
+"mode": "relokacja",
+"salary": "",
+"url": "https://jobxdubai.com/jobs/22428-commercial-manager-butchery.md",
+"portal": "JobXDubai",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Strona zwróciła 403 – ocena z opisu wyszukiwarki: kierowanie strategią handlową kategorii mięsa (świeże mięso, drób, przetwory) w sieci detalicznej; poziom manager, nie dyrektor, to zakup detaliczny, nie międzynarodowy trading. Nie ustalono daty ani sponsoringu wizy.",
+"query": "commercial director meat Dubai Bayt",
+"added": "2026-12-30",
+"addedAt": "2026-12-30T14:15:25+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+},
+{
+"id": "z6b618b62e3",
+"title": "Category Procurement Manager – Protein",
+"employer": "",
+"place": "Wielka Brytania",
+"country": "Wielka Brytania",
+"mode": "nieznany",
+"salary": "",
+"url": "https://findajob.dwp.gov.uk/details/16634197",
+"portal": "Find a job (DWP)",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Strona nie pobrała się (timeout) – ocena z samego tytułu: zakupy kategorii białka, poziom manager. Brak informacji o pracodawcy, trybie pracy, relokacji i dacie.",
+"query": "head of protein trading relocation United Kingdom job",
+"added": "2026-12-30",
+"addedAt": "2026-12-30T14:15:25+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
