@@ -1,0 +1,62 @@
+[
+{
+"_przebieg": {
+"data": "2026-12-31T09:10",
+"nowe": 1,
+"pominiete": 2,
+"wyszukiwan": 6,
+"podsumowanie": "Sześć zapytań dało tylko jedną nową ofertę (Category Lead Protein, Londyn, słaba, bez daty); dwie pominięte jako nieaktualne. Nic dyrektorskiego w handlu mięsem. Brak portali i statusów od żony – nic nowego do nauki.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna",
+"stan": "działa",
+"uwaga": "głównie te same, już widziane oferty",
+"ofert": 1
+},
+{
+"id": "",
+"nazwa": "Seek (Australia)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "tylko listy kategorii",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "JobStreet / CareerViet (Azja)",
+"stan": "brak wyników",
+"uwaga": "oferty operacyjne, nie dyrektorskie",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Bayt / Qureos (Bliski Wschód)",
+"stan": "brak wyników",
+"uwaga": "oferta Kuwait wygasła",
+"ofert": 0
+}
+]
+}
+},
+{
+"id": "z45dc471abd",
+"title": "Category Lead, Protein, London",
+"employer": "",
+"place": "Londyn, Wielka Brytania",
+"country": "Wielka Brytania",
+"mode": "nieznany",
+"salary": "",
+"url": "https://jobs.foodmanufacture.co.uk/job/841573/category-lead-protein-london/",
+"portal": "Food Manufacture Jobs",
+"posted": "",
+"expires": "",
+"rating": "slabe",
+"note": "Brak daty publikacji – aktualność niepotwierdzona. Treści nie pobrano (403), ocena tylko z tytułu i opisu wyszukiwarki. Rola category/procurement w białku, raczej zakupy kategorii niż trading mięsem; poziom i pracodawca niepotwierdzone, brak informacji o relokacji i wizie.",
+"query": "protein trading director job UK December 2026",
+"added": "2026-12-31",
+"addedAt": "2026-12-31T09:08:45+01:00",
+"hasText": false,
+"sections": [],
+"fetched": ""
+}
+]
