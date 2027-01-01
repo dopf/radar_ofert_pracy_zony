@@ -1,0 +1,34 @@
+[
+{
+"_przebieg": {
+"data": "2027-01-01T09:00",
+"nowe": 0,
+"pominiete": 2,
+"wyszukiwan": 8,
+"podsumowanie": "8 zapytań dało 8 kandydatów, z czego 6 już było w bazie; 2 nowe (nieaktualna oferta z 2022 i wygasła juniorska z Wietnamu) pominięto. Nic dyrektorskiego w handlu mięsem.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna (UK/remote)",
+"stan": "działa",
+"uwaga": "te same oferty co wcześniej",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Seek Australia",
+"stan": "tylko wyszukiwarka",
+"uwaga": "tylko listy",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Singapur / Wietnam / Dubaj",
+"stan": "brak wyników",
+"uwaga": "nic nowego na poziomie dyrektorskim",
+"ofert": 0
+}
+]
+}
+}
+]
