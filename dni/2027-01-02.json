@@ -1,0 +1,48 @@
+[
+{
+"_przebieg": {
+"data": "2027-01-02T09:00",
+"nowe": 0,
+"pominiete": 3,
+"wyszukiwan": 6,
+"podsumowanie": "Dziś bez nowych ofert: 3 nowe wyniki odpadły (oferta usunięta, sprzedaż detaliczna w USA). Nic dyrektorskiego w handlu mięsem; pozostałe wyniki już widziane.",
+"zrodla": [
+{
+"id": "",
+"nazwa": "Wyszukiwarka ogólna (zdalnie/UK)",
+"stan": "działa",
+"uwaga": "głównie oferty już znane lub z USA",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Seek (Australia)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "tylko listy kategorii",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Dubaj (Talentmate, GulfTalent, Bayt)",
+"stan": "brak wyników",
+"uwaga": "brak ofert w mięsie na poziomie dyrektora",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "Hongkong (CTgoodjobs)",
+"stan": "tylko wyszukiwarka",
+"uwaga": "oferty już widziane lub niższego poziomu",
+"ofert": 0
+},
+{
+"id": "",
+"nazwa": "JobStreet / Azja Płd.-Wsch.",
+"stan": "tylko wyszukiwarka",
+"uwaga": "tylko profile firm i stare oferty",
+"ofert": 0
+}
+]
+}
+}
+]
